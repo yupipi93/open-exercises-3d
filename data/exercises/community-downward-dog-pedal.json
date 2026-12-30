@@ -1,0 +1,232 @@
+{
+ "id": "community-downward-dog-pedal",
+ "name": {
+  "en": "Downward Dog Pedal",
+  "es": "Perro boca abajo pedaleando",
+  "fr": "Chien tête en bas en pédalant",
+  "de": "Herabschauender Hund mit Treten",
+  "it": "Cane a testa in giù pedalando",
+  "pt": "Cachorro olhando para baixo pedalando"
+ },
+ "steps": {
+  "en": [
+   "From a plank, raise your hips into an upside-down V.",
+   "Push the floor with your hands and make your back long.",
+   "Bend one knee and lower the opposite heel towards the floor.",
+   "Alternate your heels slowly."
+  ],
+  "es": [
+   "Desde plancha, sube la cadera hasta formar una V invertida.",
+   "Empuja el suelo con las manos y alarga la espalda.",
+   "Dobla una rodilla y baja el talón contrario hacia el suelo.",
+   "Alterna los talones, despacio."
+  ],
+  "fr": [
+   "Depuis la planche, monte les hanches en V inversé.",
+   "Pousse le sol avec les mains et allonge le dos.",
+   "Plie un genou et descends le talon opposé vers le sol.",
+   "Alterne les talons lentement."
+  ],
+  "de": [
+   "Hebe aus der Planke die Hüfte zu einem umgekehrten V.",
+   "Drück mit den Händen in den Boden und mach den Rücken lang.",
+   "Beuge ein Knie und senke die gegenüberliegende Ferse zum Boden.",
+   "Wechsle die Fersen langsam ab."
+  ],
+  "it": [
+   "Dal plank, solleva le anche formando una V rovesciata.",
+   "Spingi il pavimento con le mani e allunga la schiena.",
+   "Piega un ginocchio e abbassa il tallone opposto verso il pavimento.",
+   "Alterna i talloni lentamente."
+  ],
+  "pt": [
+   "Da prancha, suba o quadril formando um V invertido.",
+   "Empurre o chão com as mãos e alongue as costas.",
+   "Dobre um joelho e baixe o calcanhar oposto em direção ao chão.",
+   "Alterne os calcanhares devagar."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "calves",
+   "hamstrings"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "groups": {
+   "calves": 0.5,
+   "hamstrings": 0.5,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 0.5,
+   "gastrocnemius": 0.5,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "delt_front": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "calf stretch"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-inchworm"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 344,
+  "thumb": "images/community-downward-dog-pedal/thumb.webp",
+  "card": "images/community-downward-dog-pedal/card.webp",
+  "start": "images/community-downward-dog-pedal/start.webp",
+  "end": "images/community-downward-dog-pedal/end.webp",
+  "between": [
+   "images/community-downward-dog-pedal/between-1.webp",
+   "images/community-downward-dog-pedal/between-2.webp",
+   "images/community-downward-dog-pedal/between-3.webp",
+   "images/community-downward-dog-pedal/between-4.webp",
+   "images/community-downward-dog-pedal/between-5.webp"
+  ],
+  "animation": "images/community-downward-dog-pedal/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-downward-dog-pedal",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

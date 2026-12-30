@@ -1,0 +1,231 @@
+{
+ "id": "community-scap-push-up",
+ "name": {
+  "en": "Scapular Push-Up",
+  "es": "Scap push-up",
+  "fr": "Pompe scapulaire",
+  "de": "Schulterblatt-Liegestütz",
+  "it": "Piegamento scapolare",
+  "pt": "Flexão escapular"
+ },
+ "steps": {
+  "en": [
+   "Get into a high plank with your hands under your shoulders.",
+   "Without bending your elbows, let your chest sink between your shoulders.",
+   "Push the floor away until your shoulder blades spread apart.",
+   "Keep your hips and head still."
+  ],
+  "es": [
+   "Ponte en plancha alta, con las manos bajo los hombros.",
+   "Sin doblar los codos, deja que el pecho baje entre los hombros.",
+   "Empuja el suelo hasta separar los omóplatos.",
+   "Mantén la cadera y la cabeza quietas."
+  ],
+  "fr": [
+   "Mets-toi en planche haute, les mains sous les épaules.",
+   "Sans plier les coudes, laisse la poitrine descendre entre les épaules.",
+   "Repousse le sol jusqu'à écarter les omoplates.",
+   "Garde les hanches et la tête immobiles."
+  ],
+  "de": [
+   "Geh in den hohen Stütz, die Hände unter den Schultern.",
+   "Lass die Brust zwischen die Schultern sinken, ohne die Ellbogen zu beugen.",
+   "Drück den Boden weg, bis die Schulterblätter auseinandergehen.",
+   "Halte Hüfte und Kopf ruhig."
+  ],
+  "it": [
+   "Mettiti in plank a braccia tese, con le mani sotto le spalle.",
+   "Senza piegare i gomiti, lascia scendere il petto tra le spalle.",
+   "Spingi il pavimento finché le scapole si allontanano.",
+   "Tieni ferme le anche e la testa."
+  ],
+  "pt": [
+   "Fique em prancha alta, com as mãos sob os ombros.",
+   "Sem dobrar os cotovelos, deixe o peito descer entre os ombros.",
+   "Empurre o chão até afastar as escápulas.",
+   "Mantenha o quadril e a cabeça parados."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "chest": 0.8,
+   "traps": 0.3
+  },
+  "shares": {
+   "serratus_anterior": 0.8,
+   "traps_middle": 0.3,
+   "pec_lower": 0.2,
+   "pec_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders",
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "protraction"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1581",
+  "everkinetic-90",
+  "everkinetic-93"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 324,
+  "thumb": "images/community-scap-push-up/thumb.webp",
+  "card": "images/community-scap-push-up/card.webp",
+  "start": "images/community-scap-push-up/start.webp",
+  "end": "images/community-scap-push-up/end.webp",
+  "between": [
+   "images/community-scap-push-up/between-1.webp",
+   "images/community-scap-push-up/between-2.webp",
+   "images/community-scap-push-up/between-3.webp",
+   "images/community-scap-push-up/between-4.webp",
+   "images/community-scap-push-up/between-5.webp"
+  ],
+  "animation": "images/community-scap-push-up/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-scap-push-up",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

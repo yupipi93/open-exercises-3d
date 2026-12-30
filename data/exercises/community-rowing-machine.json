@@ -1,0 +1,250 @@
+{
+ "id": "community-rowing-machine",
+ "name": {
+  "en": "Rowing Machine",
+  "es": "Remo en máquina",
+  "fr": "Rameur",
+  "de": "Rudergerät",
+  "it": "Vogatore",
+  "pt": "Remo ergômetro"
+ },
+ "steps": {
+  "en": [
+   "Adjust the straps and start with bent knees and straight arms.",
+   "Push with your legs first, with a firm back.",
+   "When your legs are almost straight, lean your trunk back a little.",
+   "Pull the handle to your lower chest.",
+   "Go back in reverse order: arms, trunk and legs. The way back is slower."
+  ],
+  "es": [
+   "Ajusta las correas y empieza con las rodillas flexionadas y los brazos estirados.",
+   "Empuja primero con las piernas, con la espalda firme.",
+   "Cuando las piernas estén casi estiradas, inclina un poco el tronco atrás.",
+   "Lleva el tirador a la parte baja del pecho.",
+   "Vuelve en orden inverso: brazos, tronco y piernas. La vuelta es más lenta."
+  ],
+  "fr": [
+   "Règle les sangles et commence genoux pliés et bras tendus.",
+   "Pousse d'abord avec les jambes, dos ferme.",
+   "Quand les jambes sont presque tendues, incline un peu le tronc en arrière.",
+   "Tire la poignée vers le bas de la poitrine.",
+   "Reviens dans l'ordre inverse : bras, tronc et jambes. Le retour est plus lent."
+  ],
+  "de": [
+   "Stell die Riemen ein und beginne mit gebeugten Knien und gestreckten Armen.",
+   "Drück zuerst mit den Beinen, der Rücken bleibt fest.",
+   "Wenn die Beine fast gestreckt sind, lehne den Rumpf etwas zurück.",
+   "Zieh den Griff zur unteren Brust.",
+   "Geh in umgekehrter Reihenfolge zurück: Arme, Rumpf und Beine. Der Rückweg ist langsamer."
+  ],
+  "it": [
+   "Regola le cinghie e inizia con le ginocchia piegate e le braccia tese.",
+   "Spingi prima con le gambe, con la schiena ferma.",
+   "Quando le gambe sono quasi tese, inclina un po' il tronco indietro.",
+   "Tira la maniglia verso la parte bassa del petto.",
+   "Torna in ordine inverso: braccia, tronco e gambe. Il ritorno è più lento."
+  ],
+  "pt": [
+   "Ajuste as tiras e comece com os joelhos dobrados e os braços estendidos.",
+   "Empurre primeiro com as pernas, com as costas firmes.",
+   "Quando as pernas estiverem quase estendidas, incline um pouco o tronco para trás.",
+   "Puxe o pegador até a parte baixa do peito.",
+   "Volte na ordem inversa: braços, tronco e pernas. A volta é mais lenta."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "lats",
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "biceps",
+   "hamstrings",
+   "lower_back"
+  ],
+  "groups": {
+   "biceps": 0.4,
+   "glutes": 0.5,
+   "hamstrings": 0.4,
+   "lats": 0.7,
+   "lower_back": 0.4,
+   "quads": 0.7
+  },
+  "shares": {
+   "latissimus": 0.7,
+   "rectus_femoris": 0.7,
+   "vastus_lateralis": 0.7,
+   "vastus_medialis": 0.7,
+   "glute_max": 0.5,
+   "biceps_brachii": 0.4,
+   "biceps_femoris": 0.4,
+   "erector_spinae": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "rowing_machine",
+ "region": [
+  "legs",
+  "back"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "row"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1725",
+  "wger-1117",
+  "wger-1119"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 444,
+  "thumb": "images/community-rowing-machine/thumb.webp",
+  "card": "images/community-rowing-machine/card.webp",
+  "start": "images/community-rowing-machine/start.webp",
+  "end": "images/community-rowing-machine/end.webp",
+  "between": [
+   "images/community-rowing-machine/between-1.webp",
+   "images/community-rowing-machine/between-2.webp",
+   "images/community-rowing-machine/between-3.webp",
+   "images/community-rowing-machine/between-4.webp",
+   "images/community-rowing-machine/between-5.webp"
+  ],
+  "animation": "images/community-rowing-machine/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-rowing-machine",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

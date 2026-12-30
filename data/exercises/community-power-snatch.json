@@ -1,0 +1,251 @@
+{
+ "id": "community-power-snatch",
+ "name": {
+  "en": "Barbell Power Snatch",
+  "es": "Power snatch",
+  "fr": "Arraché en puissance à la barre",
+  "de": "Power Snatch mit der Langhantel",
+  "it": "Power snatch con bilanciere",
+  "pt": "Power snatch com barra"
+ },
+ "steps": {
+  "en": [
+   "Take a very wide grip with your chest up and your back flat.",
+   "Lift the bar close to your legs.",
+   "When it reaches your hips, extend them hard and shrug.",
+   "Catch the bar overhead with straight arms in a half squat.",
+   "Stand up. Learn the technique with an empty bar first."
+  ],
+  "es": [
+   "Agarra la barra muy ancho, con el pecho alto y la espalda plana.",
+   "Sube la barra pegada a las piernas.",
+   "Al llegar a la cadera, extiéndela de golpe y encoge los hombros.",
+   "Recibe la barra arriba, con los brazos estirados y media sentadilla.",
+   "Ponte de pie. Aprende primero la técnica con la barra vacía."
+  ],
+  "fr": [
+   "Prends la barre très large, poitrine haute et dos plat.",
+   "Monte la barre près des jambes.",
+   "Quand elle arrive aux hanches, tends-les d'un coup et hausse les épaules.",
+   "Reçois la barre au-dessus de la tête, bras tendus, en demi-squat.",
+   "Relève-toi. Apprends d'abord la technique avec la barre à vide."
+  ],
+  "de": [
+   "Greif sehr weit, die Brust hoch und der Rücken flach.",
+   "Zieh die Stange nah an den Beinen hoch.",
+   "Wenn sie an der Hüfte ist, streck diese schnell und zieh die Schultern hoch.",
+   "Fang die Stange über dem Kopf mit gestreckten Armen in der halben Kniebeuge.",
+   "Steh auf. Lerne die Technik zuerst mit der leeren Stange."
+  ],
+  "it": [
+   "Impugna molto largo, con il petto alto e la schiena piatta.",
+   "Alza il bilanciere vicino alle gambe.",
+   "Quando arriva alle anche, estendile di colpo e alza le spalle.",
+   "Ricevi il bilanciere sopra la testa a braccia tese, in mezzo squat.",
+   "Alzati. Impara prima la tecnica con il bilanciere scarico."
+  ],
+  "pt": [
+   "Segure a barra bem aberta, com o peito alto e as costas retas.",
+   "Suba a barra perto das pernas.",
+   "Quando chegar ao quadril, estenda-o com força e encolha os ombros.",
+   "Receba a barra acima da cabeça com os braços estendidos, em meio agachamento.",
+   "Fique em pé. Aprenda primeiro a técnica com a barra vazia."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "hamstrings",
+   "quads"
+  ],
+  "secondary": [
+   "lower_back",
+   "traps",
+   "shoulders"
+  ],
+  "groups": {
+   "glutes": 0.9,
+   "hamstrings": 0.9,
+   "lower_back": 0.7,
+   "quads": 0.9,
+   "shoulders": 0.6,
+   "traps": 0.7
+  },
+  "shares": {
+   "biceps_femoris": 0.9,
+   "glute_max": 0.9,
+   "rectus_femoris": 0.9,
+   "semimembranosus": 0.9,
+   "semitendinosus": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "erector_spinae": 0.7,
+   "traps_upper": 0.7,
+   "delt_side": 0.6
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "snatch"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-899",
+  "wger-1940",
+  "community-clean-pull"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 480,
+  "height": 614,
+  "thumb": "images/community-power-snatch/thumb.webp",
+  "card": "images/community-power-snatch/card.webp",
+  "start": "images/community-power-snatch/start.webp",
+  "end": "images/community-power-snatch/end.webp",
+  "between": [
+   "images/community-power-snatch/between-1.webp",
+   "images/community-power-snatch/between-2.webp",
+   "images/community-power-snatch/between-3.webp",
+   "images/community-power-snatch/between-4.webp",
+   "images/community-power-snatch/between-5.webp"
+  ],
+  "animation": "images/community-power-snatch/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-power-snatch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

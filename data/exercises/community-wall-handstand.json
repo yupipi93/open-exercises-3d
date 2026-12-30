@@ -1,0 +1,233 @@
+{
+ "id": "community-wall-handstand",
+ "name": {
+  "en": "Wall-Facing Handstand Hold",
+  "es": "Pino de cara a la pared",
+  "fr": "Équilibre sur les mains face au mur",
+  "de": "Handstand mit dem Gesicht zur Wand",
+  "it": "Verticale di fronte al muro",
+  "pt": "Parada de mãos de frente para a parede"
+ },
+ "steps": {
+  "en": [
+   "With your back to the wall, put your hands on the floor.",
+   "Walk your feet up the wall and bring your hands closer until you are almost vertical.",
+   "Push the floor and squeeze your abs and glutes.",
+   "Hold only while you can breathe well.",
+   "Come down slowly by walking your hands forward."
+  ],
+  "es": [
+   "De espaldas a la pared, apoya las manos en el suelo.",
+   "Sube los pies por la pared y acerca las manos hasta quedar casi vertical.",
+   "Empuja el suelo y aprieta abdomen y glúteos.",
+   "Mantén solo mientras respires bien.",
+   "Baja caminando con las manos hacia delante, despacio."
+  ],
+  "fr": [
+   "Dos au mur, pose les mains au sol.",
+   "Monte les pieds le long du mur et rapproche les mains jusqu'à être presque à la verticale.",
+   "Pousse le sol et serre les abdos et les fessiers.",
+   "Tiens seulement tant que tu respires bien.",
+   "Redescends lentement en avançant les mains."
+  ],
+  "de": [
+   "Steh mit dem Rücken zur Wand und setz die Hände auf den Boden.",
+   "Geh mit den Füßen die Wand hoch und rück mit den Händen näher, bis du fast senkrecht bist.",
+   "Drück in den Boden und spann Bauch und Gesäß an.",
+   "Halte nur, solange du gut atmen kannst.",
+   "Komm langsam herunter, indem du mit den Händen nach vorn wanderst."
+  ],
+  "it": [
+   "Con la schiena verso il muro, metti le mani a terra.",
+   "Sali con i piedi sul muro e avvicina le mani finché sei quasi verticale.",
+   "Spingi il pavimento e stringi addome e glutei.",
+   "Tieni solo finché respiri bene.",
+   "Scendi lentamente camminando in avanti con le mani."
+  ],
+  "pt": [
+   "De costas para a parede, apoie as mãos no chão.",
+   "Suba os pés pela parede e aproxime as mãos até ficar quase na vertical.",
+   "Empurre o chão e contraia abdômen e glúteos.",
+   "Segure só enquanto respirar bem.",
+   "Desça devagar, caminhando com as mãos para a frente."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "triceps",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.4,
+   "shoulders": 0.9,
+   "traps": 0.5,
+   "triceps": 0.5
+  },
+  "shares": {
+   "delt_front": 0.9,
+   "delt_side": 0.7,
+   "traps_upper": 0.5,
+   "triceps_lateral": 0.5,
+   "triceps_long": 0.5,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "isometric hold"
+ },
+ "one_side": false,
+ "hold": true,
+ "similar": [
+  "community-pike-hold",
+  "gw-thumb-isometric",
+  "wger-454"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 216,
+  "height": 614,
+  "thumb": "images/community-wall-handstand/thumb.webp",
+  "card": "images/community-wall-handstand/card.webp",
+  "still": "images/community-wall-handstand/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-wall-handstand",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

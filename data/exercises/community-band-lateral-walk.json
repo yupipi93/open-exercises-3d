@@ -1,0 +1,230 @@
+{
+ "id": "community-band-lateral-walk",
+ "name": {
+  "en": "Banded Lateral Walk",
+  "es": "Paso lateral con banda",
+  "fr": "Marche latérale avec bande",
+  "de": "Seitgang mit Band",
+  "it": "Camminata laterale con elastico",
+  "pt": "Caminhada lateral com faixa"
+ },
+ "steps": {
+  "en": [
+   "Put the band above your ankles and bend your knees a little.",
+   "Take a step to the side without letting your knees fall in.",
+   "Bring the other foot closer with control and keep the tension.",
+   "Do all the steps to one side, then to the other."
+  ],
+  "es": [
+   "Pon la banda por encima de los tobillos y flexiona un poco las rodillas.",
+   "Da un paso al lado sin que las rodillas se vayan hacia dentro.",
+   "Acerca el otro pie con control, manteniendo la tensión.",
+   "Haz todos los pasos hacia un lado y luego hacia el otro."
+  ],
+  "fr": [
+   "Mets la bande au-dessus des chevilles et plie un peu les genoux.",
+   "Fais un pas de côté sans laisser les genoux rentrer.",
+   "Rapproche l'autre pied en contrôlant et garde la tension.",
+   "Fais tous les pas d'un côté, puis de l'autre."
+  ],
+  "de": [
+   "Leg das Band über die Knöchel und beuge die Knie leicht.",
+   "Mach einen Schritt zur Seite, ohne dass die Knie nach innen fallen.",
+   "Zieh den anderen Fuß kontrolliert nach und halte die Spannung.",
+   "Mache alle Schritte zu einer Seite, dann zur anderen."
+  ],
+  "it": [
+   "Metti l'elastico sopra le caviglie e piega un po' le ginocchia.",
+   "Fai un passo di lato senza far cadere le ginocchia in dentro.",
+   "Avvicina l'altro piede con controllo e mantieni la tensione.",
+   "Fai tutti i passi da un lato, poi dall'altro."
+  ],
+  "pt": [
+   "Coloque a faixa acima dos tornozelos e dobre um pouco os joelhos.",
+   "Dê um passo para o lado sem deixar os joelhos caírem para dentro.",
+   "Aproxime o outro pé com controle e mantenha a tensão.",
+   "Faça todos os passos para um lado e depois para o outro."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "groups": {
+   "glutes": 0.8,
+   "quads": 0.3
+  },
+  "shares": {
+   "glute_med": 0.8,
+   "glute_max": 0.4,
+   "rectus_femoris": 0.3,
+   "vastus_lateralis": 0.3,
+   "vastus_medialis": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip abduction"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-905",
+  "gw-side-lying-hip-abduction",
+  "wger-1748"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 310,
+  "height": 614,
+  "thumb": "images/community-band-lateral-walk/thumb.webp",
+  "card": "images/community-band-lateral-walk/card.webp",
+  "start": "images/community-band-lateral-walk/start.webp",
+  "end": "images/community-band-lateral-walk/end.webp",
+  "between": [
+   "images/community-band-lateral-walk/between-1.webp",
+   "images/community-band-lateral-walk/between-2.webp",
+   "images/community-band-lateral-walk/between-3.webp",
+   "images/community-band-lateral-walk/between-4.webp",
+   "images/community-band-lateral-walk/between-5.webp"
+  ],
+  "animation": "images/community-band-lateral-walk/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-band-lateral-walk",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

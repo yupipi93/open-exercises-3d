@@ -1,0 +1,250 @@
+{
+ "id": "community-power-clean",
+ "name": {
+  "en": "Barbell Power Clean",
+  "es": "Power clean",
+  "fr": "Épaulé en puissance à la barre",
+  "de": "Power Clean mit der Langhantel",
+  "it": "Power clean con bilanciere",
+  "pt": "Power clean com barra"
+ },
+ "steps": {
+  "en": [
+   "Set up with the bar over your midfoot, your arms straight and your chest up.",
+   "Push the floor away and lift the bar close to your legs.",
+   "Once it passes your knees, extend your hips hard and shrug.",
+   "Pull your elbows under and catch the bar on your shoulders in a half squat.",
+   "Finish standing. If your chest drops, use less weight."
+  ],
+  "es": [
+   "Colócate con la barra sobre la mitad del pie, los brazos estirados y el pecho alto.",
+   "Empuja el suelo y sube la barra pegada a las piernas.",
+   "Al pasar las rodillas, extiende la cadera de golpe y encoge los hombros.",
+   "Mete los codos por debajo y recibe la barra en los hombros con media sentadilla.",
+   "Termina de pie. Si se te cae el pecho, baja el peso."
+  ],
+  "fr": [
+   "Place la barre au-dessus du milieu des pieds, bras tendus et poitrine haute.",
+   "Pousse le sol et monte la barre près des jambes.",
+   "Une fois les genoux passés, tends les hanches d'un coup et hausse les épaules.",
+   "Passe les coudes dessous et reçois la barre sur les épaules en demi-squat.",
+   "Termine debout. Si ta poitrine tombe, mets moins de poids."
+  ],
+  "de": [
+   "Stell dich so hin, dass die Stange über der Fußmitte ist, Arme gestreckt und Brust hoch.",
+   "Drück den Boden weg und zieh die Stange nah an den Beinen hoch.",
+   "Sobald sie an den Knien vorbei ist, streck die Hüfte schnell und zieh die Schultern hoch.",
+   "Bring die Ellbogen darunter und fang die Stange in der halben Kniebeuge auf den Schultern.",
+   "Steh am Ende auf. Wenn die Brust absinkt, nimm weniger Gewicht."
+  ],
+  "it": [
+   "Mettiti con il bilanciere sopra la metà dei piedi, braccia tese e petto alto.",
+   "Spingi il pavimento e alza il bilanciere vicino alle gambe.",
+   "Superate le ginocchia, estendi le anche di colpo e alza le spalle.",
+   "Porta i gomiti sotto e ricevi il bilanciere sulle spalle in mezzo squat.",
+   "Finisci in piedi. Se il petto cade, usa meno peso."
+  ],
+  "pt": [
+   "Posicione-se com a barra sobre o meio dos pés, braços estendidos e peito alto.",
+   "Empurre o chão e suba a barra perto das pernas.",
+   "Ao passar dos joelhos, estenda o quadril com força e encolha os ombros.",
+   "Passe os cotovelos por baixo e receba a barra nos ombros em meio agachamento.",
+   "Termine em pé. Se o peito cair, use menos peso."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "hamstrings",
+   "quads"
+  ],
+  "secondary": [
+   "lower_back",
+   "traps",
+   "calves"
+  ],
+  "groups": {
+   "calves": 0.4,
+   "glutes": 0.9,
+   "hamstrings": 0.9,
+   "lower_back": 0.7,
+   "quads": 0.9,
+   "traps": 0.7
+  },
+  "shares": {
+   "biceps_femoris": 0.9,
+   "glute_max": 0.9,
+   "rectus_femoris": 0.9,
+   "semimembranosus": 0.9,
+   "semitendinosus": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "erector_spinae": 0.7,
+   "traps_upper": 0.7,
+   "gastrocnemius": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "clean"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-clean-pull",
+  "community-hang-power-clean",
+  "wger-1087"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 542,
+  "height": 614,
+  "thumb": "images/community-power-clean/thumb.webp",
+  "card": "images/community-power-clean/card.webp",
+  "start": "images/community-power-clean/start.webp",
+  "end": "images/community-power-clean/end.webp",
+  "between": [
+   "images/community-power-clean/between-1.webp",
+   "images/community-power-clean/between-2.webp",
+   "images/community-power-clean/between-3.webp",
+   "images/community-power-clean/between-4.webp",
+   "images/community-power-clean/between-5.webp"
+  ],
+  "animation": "images/community-power-clean/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-power-clean",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

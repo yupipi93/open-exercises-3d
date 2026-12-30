@@ -1,0 +1,239 @@
+{
+ "id": "community-thread-the-needle",
+ "name": {
+  "en": "Thread the Needle",
+  "es": "Thread the needle (enhebrar la aguja)",
+  "fr": "Passage du fil dans l'aiguille",
+  "de": "Nadel einfädeln",
+  "it": "Infila l'ago",
+  "pt": "Enfiar a agulha"
+ },
+ "steps": {
+  "en": [
+   "Get on your hands and knees with your hands under your shoulders.",
+   "Slide one arm under your chest with the palm up.",
+   "Lower that shoulder towards the floor by turning your upper back.",
+   "Keep your hips still and breathe.",
+   "Come back slowly. Do them all, then change sides."
+  ],
+  "es": [
+   "Ponte a cuatro apoyos, con las manos bajo los hombros.",
+   "Pasa un brazo por debajo del pecho, con la palma hacia arriba.",
+   "Baja ese hombro hacia el suelo girando desde la espalda alta.",
+   "Mantén la cadera quieta y respira.",
+   "Vuelve despacio. Haz todas y cambia de lado."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes, les mains sous les épaules.",
+   "Glisse un bras sous la poitrine, paume vers le haut.",
+   "Baisse cette épaule vers le sol en tournant le haut du dos.",
+   "Garde les hanches immobiles et respire.",
+   "Reviens lentement. Fais toutes les répétitions, puis change de côté."
+  ],
+  "de": [
+   "Geh in den Vierfüßlerstand, die Hände unter den Schultern.",
+   "Schiebe einen Arm mit der Handfläche nach oben unter der Brust durch.",
+   "Senke diese Schulter zum Boden, indem du den oberen Rücken drehst.",
+   "Halte die Hüfte ruhig und atme.",
+   "Komm langsam zurück. Mache alle Wiederholungen, dann wechsle die Seite."
+  ],
+  "it": [
+   "Mettiti a quattro zampe, con le mani sotto le spalle.",
+   "Fai passare un braccio sotto il petto, con il palmo verso l'alto.",
+   "Abbassa quella spalla verso il pavimento ruotando la parte alta della schiena.",
+   "Tieni ferme le anche e respira.",
+   "Torna lentamente. Fai tutte le ripetizioni, poi cambia lato."
+  ],
+  "pt": [
+   "Fique em quatro apoios, com as mãos sob os ombros.",
+   "Passe um braço por baixo do peito, com a palma para cima.",
+   "Baixe esse ombro em direção ao chão girando a parte alta das costas.",
+   "Mantenha o quadril parado e respire.",
+   "Volte devagar. Faça todas e troque de lado."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "lats",
+   "shoulders"
+  ],
+  "groups": {
+   "lats": 0.3,
+   "shoulders": 0.3,
+   "traps": 0.5
+  },
+  "shares": {
+   "rhomboids": 0.5,
+   "traps_middle": 0.5,
+   "delt_rear": 0.3,
+   "latissimus": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "rotation"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "community-worlds-greatest-stretch",
+  "gw-open-book",
+  "wger-1089"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 442,
+  "thumb": "images/community-thread-the-needle/thumb.webp",
+  "card": "images/community-thread-the-needle/card.webp",
+  "start": "images/community-thread-the-needle/start.webp",
+  "end": "images/community-thread-the-needle/end.webp",
+  "between": [
+   "images/community-thread-the-needle/between-1.webp",
+   "images/community-thread-the-needle/between-2.webp",
+   "images/community-thread-the-needle/between-3.webp",
+   "images/community-thread-the-needle/between-4.webp",
+   "images/community-thread-the-needle/between-5.webp"
+  ],
+  "animation": "images/community-thread-the-needle/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-thread-the-needle",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -3,6 +3,13 @@
 Versions follow [semantic versioning](https://semver.org). An id is never used twice and never changes its meaning.
 A field that disappears or changes its type is a new major version.
 
+## Unreleased
+
+- 54 new exercises with ids `community-<name>`: 30 for warm-up and mobility (cat-camel, 90/90, cossack squat, couch stretch, inchworm...) and
+  24 from CrossFit (burpee, thruster, power clean, box jump, double under, rowing machine, muscle-up, rope climb...). Pictures, animations,
+  muscles, links, and names and steps in English, Spanish, French, German, Italian and Portuguese (all `machine`).
+- The id and picture paths of the schema also accept `community-<name>`. Nothing was renamed or removed.
+
 ## 1.2.0 (2026-12-29)
 
 - New exercise `gw-single-leg-partial-squat` (Single-Leg Partial Squat): on one leg with no support, down to about 60 degrees at the

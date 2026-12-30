@@ -1,0 +1,235 @@
+{
+ "id": "community-band-external-rotation",
+ "name": {
+  "en": "Banded External Rotation",
+  "es": "Rotación externa con banda",
+  "fr": "Rotation externe avec bande",
+  "de": "Außenrotation mit Band",
+  "it": "Rotazione esterna con elastico",
+  "pt": "Rotação externa com faixa"
+ },
+ "steps": {
+  "en": [
+   "Hold a band in your hands with your elbows bent at 90 degrees and close to your body.",
+   "Bring your shoulder blades together a little.",
+   "Open your forearms outwards without moving your elbows away.",
+   "Come back slowly, without letting the band pull you.",
+   "You can also do one side at a time, with the band fixed to something firm."
+  ],
+  "es": [
+   "Coge una banda con las manos, con los codos a 90 grados y pegados al cuerpo.",
+   "Junta un poco los omóplatos.",
+   "Abre los antebrazos hacia fuera sin separar los codos.",
+   "Vuelve despacio, sin que la banda tire de ti.",
+   "También puedes ir de un lado en uno, con la banda sujeta a un punto fijo."
+  ],
+  "fr": [
+   "Tiens une bande dans les mains, coudes pliés à 90 degrés et près du corps.",
+   "Rapproche un peu les omoplates.",
+   "Ouvre les avant-bras vers l'extérieur sans écarter les coudes.",
+   "Reviens lentement, sans te laisser tirer par la bande.",
+   "Tu peux aussi faire un côté à la fois, avec la bande fixée à un point solide."
+  ],
+  "de": [
+   "Halte ein Band in den Händen, die Ellbogen 90 Grad gebeugt und nah am Körper.",
+   "Zieh die Schulterblätter leicht zusammen.",
+   "Öffne die Unterarme nach außen, ohne die Ellbogen abzuheben.",
+   "Komm langsam zurück, ohne dich vom Band ziehen zu lassen.",
+   "Du kannst auch eine Seite nach der anderen üben, mit dem Band an einem festen Punkt."
+  ],
+  "it": [
+   "Tieni un elastico tra le mani, con i gomiti piegati a 90 gradi e vicini al corpo.",
+   "Avvicina un po' le scapole.",
+   "Apri gli avambracci verso l'esterno senza staccare i gomiti.",
+   "Torna lentamente, senza farti tirare dall'elastico.",
+   "Puoi anche fare un lato alla volta, con l'elastico fissato a un punto solido."
+  ],
+  "pt": [
+   "Segure uma faixa nas mãos, com os cotovelos dobrados a 90 graus e perto do corpo.",
+   "Aproxime um pouco as escápulas.",
+   "Abra os antebraços para fora sem afastar os cotovelos.",
+   "Volte devagar, sem deixar a faixa puxar você.",
+   "Você também pode fazer um lado de cada vez, com a faixa presa a um ponto firme."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 0.9,
+   "traps": 0.3
+  },
+  "shares": {
+   "infraspinatus": 0.9,
+   "teres_minor": 0.9,
+   "delt_rear": 0.4,
+   "traps_middle": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "external rotation"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-109",
+  "everkinetic-143",
+  "everkinetic-152"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 350,
+  "height": 614,
+  "thumb": "images/community-band-external-rotation/thumb.webp",
+  "card": "images/community-band-external-rotation/card.webp",
+  "start": "images/community-band-external-rotation/start.webp",
+  "end": "images/community-band-external-rotation/end.webp",
+  "between": [
+   "images/community-band-external-rotation/between-1.webp",
+   "images/community-band-external-rotation/between-2.webp",
+   "images/community-band-external-rotation/between-3.webp",
+   "images/community-band-external-rotation/between-4.webp",
+   "images/community-band-external-rotation/between-5.webp"
+  ],
+  "animation": "images/community-band-external-rotation/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-band-external-rotation",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

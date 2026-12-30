@@ -1,0 +1,226 @@
+{
+ "id": "community-wrist-rocks",
+ "name": {
+  "en": "Wrist Rocks",
+  "es": "Balanceos de muñeca",
+  "fr": "Balancements des poignets",
+  "de": "Handgelenk-Wippen",
+  "it": "Oscillazioni dei polsi",
+  "pt": "Balanços de punho"
+ },
+ "steps": {
+  "en": [
+   "Get on your hands and knees with your palms down and your fingers forward.",
+   "Shift your weight forward until your shoulders pass your hands.",
+   "Go back without lifting your palms.",
+   "Add weight little by little."
+  ],
+  "es": [
+   "Ponte a cuatro apoyos, con las palmas en el suelo y los dedos hacia delante.",
+   "Lleva el peso hacia delante hasta pasar los hombros por delante de las manos.",
+   "Vuelve atrás sin levantar las palmas.",
+   "Carga el peso poco a poco."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes, paumes au sol et doigts vers l'avant.",
+   "Déplace le poids vers l'avant jusqu'à ce que les épaules dépassent les mains.",
+   "Reviens sans décoller les paumes.",
+   "Charge le poids petit à petit."
+  ],
+  "de": [
+   "Geh in den Vierfüßlerstand, Handflächen am Boden und Finger nach vorn.",
+   "Verlagere das Gewicht nach vorn, bis die Schultern vor den Händen sind.",
+   "Geh zurück, ohne die Handflächen abzuheben.",
+   "Belaste nach und nach mehr."
+  ],
+  "it": [
+   "Mettiti a quattro zampe, con i palmi a terra e le dita in avanti.",
+   "Sposta il peso in avanti finché le spalle superano le mani.",
+   "Torna indietro senza staccare i palmi.",
+   "Aumenta il carico poco a poco."
+  ],
+  "pt": [
+   "Fique em quatro apoios, com as palmas no chão e os dedos para a frente.",
+   "Leve o peso para a frente até os ombros passarem das mãos.",
+   "Volte sem tirar as palmas do chão.",
+   "Aumente a carga aos poucos."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "forearms": 0.5
+  },
+  "shares": {
+   "finger_flexors": 0.5,
+   "wrist_flexors": 0.5,
+   "finger_extensors": 0.3,
+   "wrist_extensors": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "wrist mobility"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-wrist-extensor-stretch",
+  "community-wrist-flexor-stretch"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 374,
+  "thumb": "images/community-wrist-rocks/thumb.webp",
+  "card": "images/community-wrist-rocks/card.webp",
+  "start": "images/community-wrist-rocks/start.webp",
+  "end": "images/community-wrist-rocks/end.webp",
+  "between": [
+   "images/community-wrist-rocks/between-1.webp",
+   "images/community-wrist-rocks/between-2.webp",
+   "images/community-wrist-rocks/between-3.webp",
+   "images/community-wrist-rocks/between-4.webp",
+   "images/community-wrist-rocks/between-5.webp"
+  ],
+  "animation": "images/community-wrist-rocks/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-wrist-rocks",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

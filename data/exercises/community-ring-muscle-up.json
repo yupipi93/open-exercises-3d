@@ -1,0 +1,245 @@
+{
+ "id": "community-ring-muscle-up",
+ "name": {
+  "en": "Ring Muscle-Up",
+  "es": "Muscle-up en anillas",
+  "fr": "Muscle-up aux anneaux",
+  "de": "Muscle-up an den Ringen",
+  "it": "Muscle-up agli anelli",
+  "pt": "Muscle-up nas argolas"
+ },
+ "steps": {
+  "en": [
+   "Hang from the rings with a false grip: your wrists over the rings.",
+   "Pull the rings to your chest with your elbows close to your body.",
+   "Bring your chest over your hands without moving the rings apart.",
+   "Push until your arms are straight.",
+   "First you need strict pull-ups and ring dips."
+  ],
+  "es": [
+   "Cuélgate de las anillas, con agarre falso: la muñeca por encima de la anilla.",
+   "Tira de las anillas hacia el pecho, con los codos cerca del cuerpo.",
+   "Pasa el pecho por encima de las manos, sin separar las anillas.",
+   "Empuja hasta estirar los brazos.",
+   "Antes necesitas dominadas y fondos en anillas estrictos."
+  ],
+  "fr": [
+   "Suspends-toi aux anneaux en fausse prise : les poignets au-dessus des anneaux.",
+   "Tire les anneaux vers la poitrine, coudes près du corps.",
+   "Passe la poitrine au-dessus des mains sans écarter les anneaux.",
+   "Pousse jusqu'à tendre les bras.",
+   "Il te faut d'abord des tractions et des dips aux anneaux stricts."
+  ],
+  "de": [
+   "Häng dich im falschen Griff an die Ringe: Die Handgelenke liegen über den Ringen.",
+   "Zieh die Ringe zur Brust, die Ellbogen nah am Körper.",
+   "Bring die Brust über die Hände, ohne die Ringe auseinanderzubewegen.",
+   "Drück, bis die Arme gestreckt sind.",
+   "Vorher brauchst du saubere Klimmzüge und Dips an den Ringen."
+  ],
+  "it": [
+   "Appenditi agli anelli con falsa presa: i polsi sopra gli anelli.",
+   "Tira gli anelli verso il petto, con i gomiti vicini al corpo.",
+   "Porta il petto sopra le mani senza allontanare gli anelli.",
+   "Spingi fino a distendere le braccia.",
+   "Prima ti servono trazioni e dip agli anelli rigorosi."
+  ],
+  "pt": [
+   "Pendure-se nas argolas com pegada falsa: os punhos por cima das argolas.",
+   "Puxe as argolas até o peito, com os cotovelos perto do corpo.",
+   "Passe o peito por cima das mãos sem afastar as argolas.",
+   "Empurre até estender os braços.",
+   "Antes você precisa de barras fixas e mergulhos nas argolas bem feitos."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "chest",
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "biceps",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.4,
+   "biceps": 0.6,
+   "chest": 0.9,
+   "lats": 0.9,
+   "triceps": 0.7
+  },
+  "shares": {
+   "latissimus": 0.9,
+   "pec_lower": 0.9,
+   "pec_upper": 0.9,
+   "triceps_lateral": 0.7,
+   "triceps_long": 0.7,
+   "biceps_brachii": 0.6,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "muscle-up"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-low-ring-transition"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 156,
+  "height": 614,
+  "thumb": "images/community-ring-muscle-up/thumb.webp",
+  "card": "images/community-ring-muscle-up/card.webp",
+  "start": "images/community-ring-muscle-up/start.webp",
+  "end": "images/community-ring-muscle-up/end.webp",
+  "between": [
+   "images/community-ring-muscle-up/between-1.webp",
+   "images/community-ring-muscle-up/between-2.webp",
+   "images/community-ring-muscle-up/between-3.webp",
+   "images/community-ring-muscle-up/between-4.webp",
+   "images/community-ring-muscle-up/between-5.webp"
+  ],
+  "animation": "images/community-ring-muscle-up/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-ring-muscle-up",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "id": "community-squat-to-stand",
+ "name": {
+  "en": "Squat to Stand",
+  "es": "Squat-to-stand",
+  "fr": "Du squat à la flexion avant",
+  "de": "Squat to Stand",
+  "it": "Dallo squat alla flessione in avanti",
+  "pt": "Do agachamento à flexão à frente"
+ },
+ "steps": {
+  "en": [
+   "Lean over and hold the tips of your feet. Bend your knees as much as you need.",
+   "Without letting go, lower your hips into a deep squat.",
+   "Lift your chest and push your knees out.",
+   "Raise your hips by straightening your legs and repeat."
+  ],
+  "es": [
+   "Inclínate y agárrate las puntas de los pies. Dobla las rodillas lo que necesites.",
+   "Sin soltarlas, baja la cadera a una sentadilla profunda.",
+   "Saca pecho y empuja las rodillas hacia fuera.",
+   "Sube la cadera estirando las piernas y repite."
+  ],
+  "fr": [
+   "Penche-toi et attrape la pointe de tes pieds. Plie les genoux autant que nécessaire.",
+   "Sans lâcher, descends les hanches en squat profond.",
+   "Sors la poitrine et pousse les genoux vers l'extérieur.",
+   "Remonte les hanches en tendant les jambes et répète."
+  ],
+  "de": [
+   "Beuge dich vor und greif deine Fußspitzen. Beuge die Knie so weit wie nötig.",
+   "Senke die Hüfte in eine tiefe Kniebeuge, ohne loszulassen.",
+   "Hebe die Brust und drück die Knie nach außen.",
+   "Hebe die Hüfte, indem du die Beine streckst, und wiederhole."
+  ],
+  "it": [
+   "Inclinati e afferra le punte dei piedi. Piega le ginocchia quanto ti serve.",
+   "Senza lasciarle, abbassa le anche in uno squat profondo.",
+   "Apri il petto e spingi le ginocchia in fuori.",
+   "Solleva le anche distendendo le gambe e ripeti."
+  ],
+  "pt": [
+   "Incline-se e segure as pontas dos pés. Dobre os joelhos o quanto precisar.",
+   "Sem soltar, baixe o quadril em um agachamento profundo.",
+   "Abra o peito e empurre os joelhos para fora.",
+   "Suba o quadril estendendo as pernas e repita."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "adductors",
+   "lower_back"
+  ],
+  "groups": {
+   "adductors": 0.3,
+   "glutes": 0.5,
+   "hamstrings": 0.5,
+   "lower_back": 0.2
+  },
+  "shares": {
+   "biceps_femoris": 0.5,
+   "glute_max": 0.5,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "adductor_longus": 0.3,
+   "adductor_magnus": 0.3,
+   "erector_spinae": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "squat"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-deep-squat-hold",
+  "everkinetic-485",
+  "everkinetic-881"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 552,
+  "height": 614,
+  "thumb": "images/community-squat-to-stand/thumb.webp",
+  "card": "images/community-squat-to-stand/card.webp",
+  "start": "images/community-squat-to-stand/start.webp",
+  "end": "images/community-squat-to-stand/end.webp",
+  "between": [
+   "images/community-squat-to-stand/between-1.webp",
+   "images/community-squat-to-stand/between-2.webp",
+   "images/community-squat-to-stand/between-3.webp",
+   "images/community-squat-to-stand/between-4.webp",
+   "images/community-squat-to-stand/between-5.webp"
+  ],
+  "animation": "images/community-squat-to-stand/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-squat-to-stand",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

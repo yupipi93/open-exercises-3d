@@ -7,8 +7,8 @@
  "properties": {
   "id": {
    "type": "string",
-   "pattern": "^((wger|everkinetic)-\\d+|gw-[a-z0-9]+(-[a-z0-9]+)*)$",
-   "description": "Never changes and is never used again. wger-N and everkinetic-N keep the number of their source; gw-<name> are exercises written for gym-week (since 1.1.0)."
+   "pattern": "^((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9]+(-[a-z0-9]+)*)$",
+   "description": "Never changes and is never used again. wger-N and everkinetic-N keep the number of their source; gw-<name> are exercises written for gym-week (since 1.1.0). community-<name> are exercises sent by contributors."
   },
   "name": {
    "type": "object",
@@ -456,29 +456,29 @@
       },
       "thumb": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "card": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "still": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "start": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "end": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "steps": {
        "type": "array",
        "items": {
         "type": "string",
-        "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+        "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
        },
        "minItems": 1
       },
@@ -486,13 +486,13 @@
        "type": "array",
        "items": {
         "type": "string",
-        "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+        "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
        },
        "minItems": 1
       },
       "animation": {
        "type": "string",
-       "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+       "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
       },
       "credit": {
        "type": "object",
@@ -567,7 +567,7 @@
        "type": "array",
        "items": {
         "type": "string",
-        "pattern": "^images/((wger|everkinetic)-\\d+|gw-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
+        "pattern": "^images/((wger|everkinetic)-\\d+|(gw|community)-[a-z0-9-]+)/[a-z0-9-]+\\.webp$"
        },
        "minItems": 1,
        "description": "Only for a movement that goes round (walking, running, a carry): the way from end back to start, after \"between\". The animation runs start, between, end, back and again from start. Since 1.1.0."

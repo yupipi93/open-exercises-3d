@@ -1,0 +1,218 @@
+{
+ "id": "community-lat-rack-stretch",
+ "name": {
+  "en": "Lat Stretch on a Bar",
+  "es": "Dorsal en barra",
+  "fr": "Étirement des dorsaux à la barre",
+  "de": "Latdehnung an der Stange",
+  "it": "Allungamento dei dorsali alla sbarra",
+  "pt": "Alongamento dos dorsais na barra"
+ },
+ "steps": {
+  "en": [
+   "Hold a fixed bar at hip height and walk back.",
+   "Send your hips back with your knees slightly bent.",
+   "Lower your chest towards the floor between your arms.",
+   "Breathe deeply and keep your spine long."
+  ],
+  "es": [
+   "Agarra una barra a la altura de la cadera y camina hacia atrás.",
+   "Lleva la cadera atrás con las rodillas algo flexionadas.",
+   "Baja el pecho hacia el suelo entre los brazos.",
+   "Respira hondo y mantén la espalda larga."
+  ],
+  "fr": [
+   "Tiens une barre fixe à hauteur de hanches et recule.",
+   "Envoie les hanches en arrière, genoux légèrement pliés.",
+   "Descends la poitrine vers le sol entre les bras.",
+   "Respire à fond et garde la colonne longue."
+  ],
+  "de": [
+   "Greif eine feste Stange auf Hüfthöhe und geh zurück.",
+   "Schieb die Hüfte nach hinten, die Knie leicht gebeugt.",
+   "Senke die Brust zwischen den Armen zum Boden.",
+   "Atme tief und halte die Wirbelsäule lang."
+  ],
+  "it": [
+   "Afferra una sbarra fissa all'altezza delle anche e cammina indietro.",
+   "Porta le anche indietro con le ginocchia un po' piegate.",
+   "Abbassa il petto verso il pavimento tra le braccia.",
+   "Respira a fondo e tieni la schiena lunga."
+  ],
+  "pt": [
+   "Segure uma barra fixa na altura do quadril e caminhe para trás.",
+   "Leve o quadril para trás com os joelhos um pouco dobrados.",
+   "Baixe o peito em direção ao chão entre os braços.",
+   "Respire fundo e mantenha a coluna longa."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "chest"
+  ],
+  "groups": {
+   "chest": 0.2,
+   "lats": 0.6,
+   "triceps": 0.3
+  },
+  "shares": {
+   "latissimus": 0.6,
+   "triceps_long": 0.3,
+   "pec_lower": 0.2,
+   "pec_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "lat stretch"
+ },
+ "one_side": false,
+ "hold": true,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 522,
+  "thumb": "images/community-lat-rack-stretch/thumb.webp",
+  "card": "images/community-lat-rack-stretch/card.webp",
+  "still": "images/community-lat-rack-stretch/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-lat-rack-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

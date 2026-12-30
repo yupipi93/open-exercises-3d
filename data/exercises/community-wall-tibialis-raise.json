@@ -1,0 +1,221 @@
+{
+ "id": "community-wall-tibialis-raise",
+ "name": {
+  "en": "Wall Tibialis Raise",
+  "es": "Tibial raises (elevación de puntas)",
+  "fr": "Relevé de pointes dos au mur",
+  "de": "Tibialis-Heben an der Wand",
+  "it": "Sollevamento delle punte al muro",
+  "pt": "Elevação das pontas dos pés na parede"
+ },
+ "steps": {
+  "en": [
+   "Lean your back on a wall with your feet one step in front.",
+   "With straight knees, lift your toes as high as you can.",
+   "Hold for one second at the top.",
+   "Lower slowly. The further your feet are, the harder it gets."
+  ],
+  "es": [
+   "Apoya la espalda en la pared, con los pies un paso por delante.",
+   "Con las rodillas estiradas, sube las puntas de los pies todo lo que puedas.",
+   "Aguanta un segundo arriba.",
+   "Baja despacio. Cuanto más lejos los pies, más difícil."
+  ],
+  "fr": [
+   "Appuie le dos au mur, les pieds un pas devant.",
+   "Genoux tendus, lève les orteils aussi haut que possible.",
+   "Tiens une seconde en haut.",
+   "Redescends lentement. Plus les pieds sont loin, plus c'est dur."
+  ],
+  "de": [
+   "Lehne den Rücken an eine Wand, die Füße einen Schritt davor.",
+   "Hebe mit gestreckten Knien die Zehen so hoch wie möglich.",
+   "Halte oben eine Sekunde.",
+   "Senke langsam. Je weiter weg die Füße, desto schwerer."
+  ],
+  "it": [
+   "Appoggia la schiena al muro, con i piedi un passo avanti.",
+   "A ginocchia tese, solleva le punte dei piedi più che puoi.",
+   "Tieni un secondo in alto.",
+   "Scendi lentamente. Più lontani sono i piedi, più è difficile."
+  ],
+  "pt": [
+   "Apoie as costas na parede, com os pés um passo à frente.",
+   "Com os joelhos estendidos, levante as pontas dos pés o máximo que puder.",
+   "Segure um segundo em cima.",
+   "Desça devagar. Quanto mais longe os pés, mais difícil."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "tibialis"
+  ],
+  "secondary": [],
+  "groups": {
+   "tibialis": 0.9
+  },
+  "shares": {
+   "tibialis_anterior": 0.9
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "tibialis raise"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-1032"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 282,
+  "height": 614,
+  "thumb": "images/community-wall-tibialis-raise/thumb.webp",
+  "card": "images/community-wall-tibialis-raise/card.webp",
+  "start": "images/community-wall-tibialis-raise/start.webp",
+  "end": "images/community-wall-tibialis-raise/end.webp",
+  "between": [
+   "images/community-wall-tibialis-raise/between-1.webp",
+   "images/community-wall-tibialis-raise/between-2.webp",
+   "images/community-wall-tibialis-raise/between-3.webp",
+   "images/community-wall-tibialis-raise/between-4.webp",
+   "images/community-wall-tibialis-raise/between-5.webp"
+  ],
+  "animation": "images/community-wall-tibialis-raise/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-wall-tibialis-raise",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

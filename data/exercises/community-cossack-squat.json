@@ -1,0 +1,247 @@
+{
+ "id": "community-cossack-squat",
+ "name": {
+  "en": "Cossack Squat",
+  "es": "Cossack squat",
+  "fr": "Squat cosaque",
+  "de": "Kosaken-Kniebeuge",
+  "it": "Cossack squat",
+  "pt": "Agachamento cossaco"
+ },
+ "steps": {
+  "en": [
+   "Stand with your legs very wide.",
+   "Go down to one side with that heel on the floor.",
+   "Keep the other leg straight with its toes pointing up.",
+   "Keep your chest up and only go as low as you can control.",
+   "Come up and change sides."
+  ],
+  "es": [
+   "De pie, con las piernas muy abiertas.",
+   "Baja hacia un lado con el talón pegado al suelo.",
+   "Deja la otra pierna estirada, con la punta del pie hacia arriba.",
+   "Mantén el pecho alto y baja solo hasta donde controles.",
+   "Sube y cambia de lado."
+  ],
+  "fr": [
+   "Tiens-toi debout, jambes très écartées.",
+   "Descends d'un côté, ce talon au sol.",
+   "Garde l'autre jambe tendue, orteils vers le haut.",
+   "Garde la poitrine haute et ne descends que jusqu'où tu contrôles.",
+   "Remonte et change de côté."
+  ],
+  "de": [
+   "Steh mit sehr weit geöffneten Beinen.",
+   "Geh zu einer Seite tief, die Ferse bleibt am Boden.",
+   "Halte das andere Bein gestreckt, die Zehen zeigen nach oben.",
+   "Halte die Brust hoch und geh nur so tief, wie du es kontrollierst.",
+   "Komm hoch und wechsle die Seite."
+  ],
+  "it": [
+   "In piedi, con le gambe molto larghe.",
+   "Scendi da un lato con il tallone a terra.",
+   "Tieni l'altra gamba tesa, con la punta del piede verso l'alto.",
+   "Tieni il petto alto e scendi solo fin dove controlli.",
+   "Risali e cambia lato."
+  ],
+  "pt": [
+   "Em pé, com as pernas bem abertas.",
+   "Desça para um lado com o calcanhar no chão.",
+   "Mantenha a outra perna estendida, com a ponta do pé para cima.",
+   "Mantenha o peito alto e desça só até onde controlar.",
+   "Suba e troque de lado."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "adductors",
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "groups": {
+   "adductors": 0.7,
+   "glutes": 0.5,
+   "quads": 0.7
+  },
+  "shares": {
+   "adductor_longus": 0.7,
+   "adductor_magnus": 0.7,
+   "rectus_femoris": 0.7,
+   "vastus_lateralis": 0.7,
+   "vastus_medialis": 0.7,
+   "glute_max": 0.5
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lateral lunge"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-882",
+  "wger-1604",
+  "wger-1653"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 462,
+  "height": 614,
+  "thumb": "images/community-cossack-squat/thumb.webp",
+  "card": "images/community-cossack-squat/card.webp",
+  "start": "images/community-cossack-squat/start.webp",
+  "end": "images/community-cossack-squat/end.webp",
+  "between": [
+   "images/community-cossack-squat/between-1.webp",
+   "images/community-cossack-squat/between-2.webp",
+   "images/community-cossack-squat/between-3.webp",
+   "images/community-cossack-squat/between-4.webp",
+   "images/community-cossack-squat/between-5.webp"
+  ],
+  "back": [
+   "images/community-cossack-squat/back-1.webp",
+   "images/community-cossack-squat/back-2.webp",
+   "images/community-cossack-squat/back-3.webp",
+   "images/community-cossack-squat/back-4.webp",
+   "images/community-cossack-squat/back-5.webp"
+  ],
+  "cycle": 4.2,
+  "animation": "images/community-cossack-squat/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-cossack-squat",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

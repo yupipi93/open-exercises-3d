@@ -1,0 +1,232 @@
+{
+ "id": "community-pancake-stretch",
+ "name": {
+  "en": "Seated Pancake Stretch",
+  "es": "Pancake sentado",
+  "fr": "Étirement du pancake assis",
+  "de": "Pancake-Dehnung im Sitzen",
+  "it": "Pancake da seduti",
+  "pt": "Panqueca sentado"
+ },
+ "steps": {
+  "en": [
+   "Sit with your legs open and straight and your toes pointing up.",
+   "Make your back long.",
+   "Lean from the hips and walk your hands forward.",
+   "Stop where your back starts to round. Breathe there."
+  ],
+  "es": [
+   "Siéntate con las piernas abiertas y estiradas, y las puntas hacia arriba.",
+   "Alarga la espalda.",
+   "Inclínate desde la cadera y camina con las manos hacia delante.",
+   "Para donde la espalda empiece a redondearse. Respira ahí."
+  ],
+  "fr": [
+   "Assieds-toi, jambes ouvertes et tendues, orteils vers le haut.",
+   "Allonge le dos.",
+   "Penche-toi depuis les hanches et avance les mains.",
+   "Arrête-toi là où le dos commence à s'arrondir. Respire là."
+  ],
+  "de": [
+   "Setz dich mit offenen, gestreckten Beinen hin, die Zehen nach oben.",
+   "Mach den Rücken lang.",
+   "Beuge dich aus der Hüfte und wandere mit den Händen nach vorn.",
+   "Stoppe, wo der Rücken rund wird. Atme dort."
+  ],
+  "it": [
+   "Siediti con le gambe aperte e tese e le punte verso l'alto.",
+   "Allunga la schiena.",
+   "Inclinati dalle anche e cammina in avanti con le mani.",
+   "Fermati dove la schiena comincia ad arrotondarsi. Respira lì."
+  ],
+  "pt": [
+   "Sente-se com as pernas abertas e estendidas e as pontas para cima.",
+   "Alongue as costas.",
+   "Incline-se a partir do quadril e caminhe com as mãos para a frente.",
+   "Pare onde as costas começarem a arredondar. Respire ali."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "adductors",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back"
+  ],
+  "groups": {
+   "adductors": 0.6,
+   "hamstrings": 0.6,
+   "lower_back": 0.2
+  },
+  "shares": {
+   "adductor_longus": 0.6,
+   "adductor_magnus": 0.6,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.6,
+   "semitendinosus": 0.6,
+   "erector_spinae": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "hamstring stretch"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-squat-to-stand"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 418,
+  "thumb": "images/community-pancake-stretch/thumb.webp",
+  "card": "images/community-pancake-stretch/card.webp",
+  "start": "images/community-pancake-stretch/start.webp",
+  "end": "images/community-pancake-stretch/end.webp",
+  "between": [
+   "images/community-pancake-stretch/between-1.webp",
+   "images/community-pancake-stretch/between-2.webp",
+   "images/community-pancake-stretch/between-3.webp",
+   "images/community-pancake-stretch/between-4.webp",
+   "images/community-pancake-stretch/between-5.webp"
+  ],
+  "animation": "images/community-pancake-stretch/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-pancake-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

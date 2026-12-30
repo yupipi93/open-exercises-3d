@@ -1,0 +1,245 @@
+{
+ "id": "community-push-jerk",
+ "name": {
+  "en": "Push Jerk",
+  "es": "Push jerk",
+  "fr": "Jeté en puissance",
+  "de": "Push Jerk",
+  "it": "Push jerk",
+  "pt": "Push jerk"
+ },
+ "steps": {
+  "en": [
+   "Stand with the bar resting on your shoulders.",
+   "Bend your knees a little with your trunk upright.",
+   "Drive hard with your legs and send the bar up.",
+   "Bend your knees again and catch the bar with straight arms.",
+   "Stand up with the bar over your midfoot."
+  ],
+  "es": [
+   "De pie, con la barra apoyada en los hombros.",
+   "Flexiona un poco las rodillas, con el tronco recto.",
+   "Empuja fuerte con las piernas y manda la barra hacia arriba.",
+   "Vuelve a flexionar las rodillas y recibe la barra con los brazos estirados.",
+   "Ponte de pie con la barra sobre la mitad del pie."
+  ],
+  "fr": [
+   "Tiens-toi debout, la barre posée sur les épaules.",
+   "Plie un peu les genoux, tronc vertical.",
+   "Pousse fort avec les jambes et envoie la barre vers le haut.",
+   "Plie de nouveau les genoux et reçois la barre bras tendus.",
+   "Relève-toi avec la barre au-dessus du milieu des pieds."
+  ],
+  "de": [
+   "Steh mit der Stange auf den Schultern.",
+   "Beuge die Knie leicht, der Rumpf bleibt aufrecht.",
+   "Drück kräftig mit den Beinen und schick die Stange nach oben.",
+   "Beuge die Knie wieder und fang die Stange mit gestreckten Armen.",
+   "Steh auf, die Stange über der Fußmitte."
+  ],
+  "it": [
+   "In piedi, con il bilanciere appoggiato sulle spalle.",
+   "Piega un po' le ginocchia, con il tronco eretto.",
+   "Spingi forte con le gambe e manda il bilanciere in alto.",
+   "Piega di nuovo le ginocchia e ricevi il bilanciere a braccia tese.",
+   "Alzati con il bilanciere sopra la metà dei piedi."
+  ],
+  "pt": [
+   "Em pé, com a barra apoiada nos ombros.",
+   "Dobre um pouco os joelhos, com o tronco ereto.",
+   "Empurre forte com as pernas e mande a barra para cima.",
+   "Dobre os joelhos de novo e receba a barra com os braços estendidos.",
+   "Fique em pé com a barra sobre o meio dos pés."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "quads",
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "glutes",
+   "calves"
+  ],
+  "groups": {
+   "calves": 0.4,
+   "glutes": 0.5,
+   "quads": 0.9,
+   "shoulders": 0.9,
+   "triceps": 0.6
+  },
+  "shares": {
+   "delt_front": 0.9,
+   "rectus_femoris": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.6,
+   "triceps_long": 0.6,
+   "glute_max": 0.5,
+   "gastrocnemius": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders",
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "jerk"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-thruster"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 454,
+  "height": 614,
+  "thumb": "images/community-push-jerk/thumb.webp",
+  "card": "images/community-push-jerk/card.webp",
+  "start": "images/community-push-jerk/start.webp",
+  "end": "images/community-push-jerk/end.webp",
+  "between": [
+   "images/community-push-jerk/between-1.webp",
+   "images/community-push-jerk/between-2.webp",
+   "images/community-push-jerk/between-3.webp",
+   "images/community-push-jerk/between-4.webp",
+   "images/community-push-jerk/between-5.webp"
+  ],
+  "animation": "images/community-push-jerk/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-push-jerk",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "id": "community-hip-90-90",
+ "name": {
+  "en": "90/90 Hip Switch",
+  "es": "90/90 de cadera",
+  "fr": "Bascule de hanches 90/90",
+  "de": "90/90-Hüftwechsel",
+  "it": "Cambio di anche 90/90",
+  "pt": "Troca de quadril 90/90"
+ },
+ "steps": {
+  "en": [
+   "Sit with both knees at 90 degrees: one leg in front and the other at your side.",
+   "Keep your chest up.",
+   "Lift your knees and turn them to the other side with your heels on the floor.",
+   "Lower them with control and repeat towards the opposite side.",
+   "If it is hard, put your hands behind you."
+  ],
+  "es": [
+   "Siéntate con las dos rodillas a 90 grados: una pierna delante y la otra al lado.",
+   "Mantén el pecho alto.",
+   "Levanta las rodillas y gíralas al otro lado, con los talones en el suelo.",
+   "Baja con control y repite hacia el lado contrario.",
+   "Si te cuesta, apoya las manos detrás."
+  ],
+  "fr": [
+   "Assieds-toi, les deux genoux à 90 degrés : une jambe devant et l'autre sur le côté.",
+   "Garde la poitrine haute.",
+   "Lève les genoux et tourne-les de l'autre côté, talons au sol.",
+   "Descends en contrôlant et répète vers le côté opposé.",
+   "Si c'est difficile, pose les mains derrière toi."
+  ],
+  "de": [
+   "Setz dich mit beiden Knien auf 90 Grad: ein Bein vorn, das andere seitlich.",
+   "Halte die Brust hoch.",
+   "Hebe die Knie und drehe sie zur anderen Seite, die Fersen bleiben am Boden.",
+   "Senke sie kontrolliert und wiederhole zur Gegenseite.",
+   "Wenn es schwer ist, stütze die Hände hinter dir auf."
+  ],
+  "it": [
+   "Siediti con le due ginocchia a 90 gradi: una gamba davanti e l'altra di lato.",
+   "Tieni il petto alto.",
+   "Solleva le ginocchia e girale dall'altra parte, con i talloni a terra.",
+   "Scendi con controllo e ripeti verso il lato opposto.",
+   "Se è difficile, appoggia le mani dietro."
+  ],
+  "pt": [
+   "Sente-se com os dois joelhos a 90 graus: uma perna à frente e a outra ao lado.",
+   "Mantenha o peito alto.",
+   "Levante os joelhos e gire-os para o outro lado, com os calcanhares no chão.",
+   "Desça com controle e repita para o lado oposto.",
+   "Se for difícil, apoie as mãos atrás."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "quads"
+  ],
+  "groups": {
+   "adductors": 0.3,
+   "glutes": 0.4,
+   "quads": 0.2
+  },
+  "shares": {
+   "glute_med": 0.4,
+   "adductor_longus": 0.3,
+   "adductor_magnus": 0.3,
+   "iliopsoas": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "hip rotation"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-lateral-leg-swing"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 464,
+  "thumb": "images/community-hip-90-90/thumb.webp",
+  "card": "images/community-hip-90-90/card.webp",
+  "start": "images/community-hip-90-90/start.webp",
+  "end": "images/community-hip-90-90/end.webp",
+  "between": [
+   "images/community-hip-90-90/between-1.webp",
+   "images/community-hip-90-90/between-2.webp",
+   "images/community-hip-90-90/between-3.webp",
+   "images/community-hip-90-90/between-4.webp",
+   "images/community-hip-90-90/between-5.webp"
+  ],
+  "animation": "images/community-hip-90-90/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-hip-90-90",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

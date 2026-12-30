@@ -1,0 +1,233 @@
+{
+ "id": "community-foam-roller-extension",
+ "name": {
+  "en": "Thoracic Extension on a Foam Roller",
+  "es": "Extensión sobre foam roller",
+  "fr": "Extension thoracique sur rouleau",
+  "de": "Brustwirbelsäulen-Streckung auf der Rolle",
+  "it": "Estensione toracica sul foam roller",
+  "pt": "Extensão torácica no rolo"
+ },
+ "steps": {
+  "en": [
+   "Lie down with the roller across your upper back and your hands behind your head.",
+   "Put your feet down and leave your hips on the floor.",
+   "Extend your back over the roller as you breathe out.",
+   "Keep your ribs down so your lower back does not arch.",
+   "Come back and move the roller a little higher."
+  ],
+  "es": [
+   "Túmbate con el rodillo cruzado bajo la espalda alta y las manos en la nuca.",
+   "Apoya los pies y deja la cadera en el suelo.",
+   "Extiende la espalda por encima del rodillo mientras sueltas el aire.",
+   "Mantén las costillas abajo para no arquear la lumbar.",
+   "Vuelve y mueve el rodillo un poco más arriba."
+  ],
+  "fr": [
+   "Allonge-toi avec le rouleau en travers du haut du dos et les mains derrière la tête.",
+   "Pose les pieds et laisse les hanches au sol.",
+   "Étends le dos par-dessus le rouleau en expirant.",
+   "Garde les côtes basses pour ne pas creuser le bas du dos.",
+   "Reviens et déplace le rouleau un peu plus haut."
+  ],
+  "de": [
+   "Leg dich mit der Rolle quer unter den oberen Rücken, die Hände hinter dem Kopf.",
+   "Stell die Füße auf und lass die Hüfte am Boden.",
+   "Strecke den Rücken beim Ausatmen über die Rolle.",
+   "Halte die Rippen unten, damit der untere Rücken nicht ins Hohlkreuz geht.",
+   "Komm zurück und schieb die Rolle etwas höher."
+  ],
+  "it": [
+   "Sdraiati con il rullo di traverso sotto la parte alta della schiena e le mani dietro la testa.",
+   "Appoggia i piedi e lascia le anche a terra.",
+   "Estendi la schiena sopra il rullo mentre espiri.",
+   "Tieni basse le costole per non inarcare la zona lombare.",
+   "Torna e sposta il rullo un po' più in alto."
+  ],
+  "pt": [
+   "Deite-se com o rolo atravessado sob a parte alta das costas e as mãos atrás da cabeça.",
+   "Apoie os pés e deixe o quadril no chão.",
+   "Estenda as costas sobre o rolo enquanto expira.",
+   "Mantenha as costelas baixas para não arquear a lombar.",
+   "Volte e mova o rolo um pouco mais para cima."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "chest"
+  ],
+  "groups": {
+   "chest": 0.2,
+   "traps": 0.4
+  },
+  "shares": {
+   "traps_middle": 0.4,
+   "pec_lower": 0.2,
+   "pec_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "spinal flexion/extension"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-cat-camel",
+  "community-wall-slide"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 216,
+  "thumb": "images/community-foam-roller-extension/thumb.webp",
+  "card": "images/community-foam-roller-extension/card.webp",
+  "start": "images/community-foam-roller-extension/start.webp",
+  "end": "images/community-foam-roller-extension/end.webp",
+  "between": [
+   "images/community-foam-roller-extension/between-1.webp",
+   "images/community-foam-roller-extension/between-2.webp",
+   "images/community-foam-roller-extension/between-3.webp",
+   "images/community-foam-roller-extension/between-4.webp",
+   "images/community-foam-roller-extension/between-5.webp"
+  ],
+  "animation": "images/community-foam-roller-extension/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-foam-roller-extension",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

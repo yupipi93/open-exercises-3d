@@ -1,0 +1,225 @@
+{
+ "id": "community-knee-to-wall",
+ "name": {
+  "en": "Knee-to-Wall Ankle Mobility",
+  "es": "Knee-to-wall (tobillo)",
+  "fr": "Mobilité de cheville genou au mur",
+  "de": "Knie-zur-Wand-Mobilisation",
+  "it": "Mobilità della caviglia ginocchio al muro",
+  "pt": "Mobilidade de tornozelo, joelho na parede"
+ },
+ "steps": {
+  "en": [
+   "Put one foot near a wall and the other knee on the floor.",
+   "Move the front knee towards the wall, over your second toe.",
+   "The heel does not lift.",
+   "Come back and repeat. If it is easy, move the foot a little further away."
+  ],
+  "es": [
+   "Pon un pie cerca de la pared y la otra rodilla en el suelo.",
+   "Lleva la rodilla de delante hacia la pared, por encima del segundo dedo.",
+   "El talón no se levanta.",
+   "Vuelve y repite. Si llegas fácil, aleja un poco el pie."
+  ],
+  "fr": [
+   "Mets un pied près d'un mur et l'autre genou au sol.",
+   "Avance le genou avant vers le mur, au-dessus du deuxième orteil.",
+   "Le talon ne se lève pas.",
+   "Reviens et répète. Si c'est facile, éloigne un peu le pied."
+  ],
+  "de": [
+   "Stell einen Fuß nah an eine Wand und das andere Knie auf den Boden.",
+   "Schieb das vordere Knie zur Wand, über den zweiten Zeh.",
+   "Die Ferse hebt nicht ab.",
+   "Komm zurück und wiederhole. Wenn es leicht ist, stell den Fuß etwas weiter weg."
+  ],
+  "it": [
+   "Metti un piede vicino al muro e l'altro ginocchio a terra.",
+   "Porta il ginocchio davanti verso il muro, sopra il secondo dito del piede.",
+   "Il tallone non si solleva.",
+   "Torna e ripeti. Se è facile, allontana un po' il piede."
+  ],
+  "pt": [
+   "Coloque um pé perto da parede e o outro joelho no chão.",
+   "Leve o joelho da frente em direção à parede, sobre o segundo dedo.",
+   "O calcanhar não sai do chão.",
+   "Volte e repita. Se for fácil, afaste um pouco o pé."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "tibialis"
+  ],
+  "groups": {
+   "calves": 0.5,
+   "tibialis": 0.2
+  },
+  "shares": {
+   "soleus": 0.5,
+   "gastrocnemius": 0.4,
+   "tibialis_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "ankle dorsiflexion"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 590,
+  "thumb": "images/community-knee-to-wall/thumb.webp",
+  "card": "images/community-knee-to-wall/card.webp",
+  "start": "images/community-knee-to-wall/start.webp",
+  "end": "images/community-knee-to-wall/end.webp",
+  "between": [
+   "images/community-knee-to-wall/between-1.webp",
+   "images/community-knee-to-wall/between-2.webp",
+   "images/community-knee-to-wall/between-3.webp",
+   "images/community-knee-to-wall/between-4.webp",
+   "images/community-knee-to-wall/between-5.webp"
+  ],
+  "animation": "images/community-knee-to-wall/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-knee-to-wall",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

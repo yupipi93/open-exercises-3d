@@ -1,0 +1,242 @@
+{
+ "id": "community-thruster",
+ "name": {
+  "en": "Barbell Thruster",
+  "es": "Thruster",
+  "fr": "Thruster à la barre",
+  "de": "Thruster mit der Langhantel",
+  "it": "Thruster con bilanciere",
+  "pt": "Thruster com barra"
+ },
+ "steps": {
+  "en": [
+   "With the bar on your shoulders, go down into a deep squat with your elbows high.",
+   "Come up hard, pushing the floor with your whole foot.",
+   "Use that drive to take the bar over your head.",
+   "Finish with straight arms and tight abs.",
+   "Lower the bar to your shoulders and go into the next squat."
+  ],
+  "es": [
+   "Con la barra en los hombros, baja a una sentadilla profunda con los codos altos.",
+   "Sube fuerte, empujando el suelo con todo el pie.",
+   "Aprovecha el impulso para llevar la barra por encima de la cabeza.",
+   "Termina con los brazos estirados y el abdomen firme.",
+   "Baja la barra a los hombros y enlaza con la siguiente sentadilla."
+  ],
+  "fr": [
+   "Barre sur les épaules, descends en squat profond, coudes hauts.",
+   "Remonte fort en poussant le sol avec tout le pied.",
+   "Profite de cet élan pour amener la barre au-dessus de la tête.",
+   "Termine bras tendus et abdos serrés.",
+   "Redescends la barre sur les épaules et enchaîne avec le squat suivant."
+  ],
+  "de": [
+   "Geh mit der Stange auf den Schultern in eine tiefe Kniebeuge, die Ellbogen hoch.",
+   "Komm kräftig hoch und drück mit dem ganzen Fuß in den Boden.",
+   "Nutze den Schwung, um die Stange über den Kopf zu bringen.",
+   "Beende mit gestreckten Armen und festem Bauch.",
+   "Senke die Stange auf die Schultern und geh in die nächste Kniebeuge."
+  ],
+  "it": [
+   "Con il bilanciere sulle spalle, scendi in uno squat profondo con i gomiti alti.",
+   "Risali forte, spingendo il pavimento con tutto il piede.",
+   "Usa la spinta per portare il bilanciere sopra la testa.",
+   "Finisci a braccia tese e addome attivo.",
+   "Abbassa il bilanciere sulle spalle e passa allo squat successivo."
+  ],
+  "pt": [
+   "Com a barra nos ombros, desça em um agachamento profundo com os cotovelos altos.",
+   "Suba forte, empurrando o chão com o pé inteiro.",
+   "Aproveite o impulso para levar a barra acima da cabeça.",
+   "Termine com os braços estendidos e o abdômen firme.",
+   "Desça a barra aos ombros e emende no próximo agachamento."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "quads",
+   "shoulders"
+  ],
+  "secondary": [
+   "glutes",
+   "triceps"
+  ],
+  "groups": {
+   "glutes": 0.7,
+   "quads": 0.9,
+   "shoulders": 0.9,
+   "triceps": 0.6
+  },
+  "shares": {
+   "delt_front": 0.9,
+   "rectus_femoris": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "glute_max": 0.7,
+   "delt_side": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_long": 0.6
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "squat to press"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-push-jerk"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 448,
+  "height": 614,
+  "thumb": "images/community-thruster/thumb.webp",
+  "card": "images/community-thruster/card.webp",
+  "start": "images/community-thruster/start.webp",
+  "end": "images/community-thruster/end.webp",
+  "between": [
+   "images/community-thruster/between-1.webp",
+   "images/community-thruster/between-2.webp",
+   "images/community-thruster/between-3.webp",
+   "images/community-thruster/between-4.webp",
+   "images/community-thruster/between-5.webp"
+  ],
+  "animation": "images/community-thruster/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-thruster",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

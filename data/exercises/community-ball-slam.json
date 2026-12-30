@@ -1,0 +1,235 @@
+{
+ "id": "community-ball-slam",
+ "name": {
+  "en": "Ball Slam",
+  "es": "Ball slam (balón al suelo)",
+  "fr": "Lancer de balle au sol",
+  "de": "Ball Slam",
+  "it": "Ball slam",
+  "pt": "Arremesso de bola no chão"
+ },
+ "steps": {
+  "en": [
+   "Take the ball and raise it over your head, stretching your body.",
+   "Throw it hard at the floor as you send your hips back.",
+   "Bend your legs at the same time as your arms come down.",
+   "Pick it up with a flat back and repeat. Use a ball that does not bounce."
+  ],
+  "es": [
+   "Coge el balón y súbelo por encima de la cabeza, estirando el cuerpo.",
+   "Lánzalo al suelo con fuerza, llevando la cadera atrás.",
+   "Flexiona las piernas a la vez que bajan los brazos.",
+   "Recógelo con la espalda plana y repite. Usa un balón que no bote."
+  ],
+  "fr": [
+   "Prends la balle et monte-la au-dessus de la tête en étirant le corps.",
+   "Lance-la fort au sol en reculant les hanches.",
+   "Plie les jambes en même temps que les bras descendent.",
+   "Ramasse-la dos plat et répète. Utilise une balle qui ne rebondit pas."
+  ],
+  "de": [
+   "Nimm den Ball und hebe ihn über den Kopf, der Körper ist gestreckt.",
+   "Wirf ihn kräftig auf den Boden und schieb dabei die Hüfte zurück.",
+   "Beuge die Beine, während die Arme nach unten gehen.",
+   "Heb ihn mit flachem Rücken auf und wiederhole. Nimm einen Ball, der nicht springt."
+  ],
+  "it": [
+   "Prendi la palla e portala sopra la testa, allungando il corpo.",
+   "Lanciala a terra con forza portando le anche indietro.",
+   "Piega le gambe mentre scendono le braccia.",
+   "Raccoglila con la schiena piatta e ripeti. Usa una palla che non rimbalza."
+  ],
+  "pt": [
+   "Pegue a bola e leve-a acima da cabeça, esticando o corpo.",
+   "Jogue-a com força no chão levando o quadril para trás.",
+   "Dobre as pernas enquanto os braços descem.",
+   "Pegue-a com as costas retas e repita. Use uma bola que não quique."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "abs",
+   "lats"
+  ],
+  "secondary": [
+   "shoulders",
+   "quads"
+  ],
+  "groups": {
+   "abs": 0.8,
+   "lats": 0.8,
+   "quads": 0.4,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "latissimus": 0.8,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "delt_front": 0.5,
+   "rectus_femoris": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "ball"
+ ],
+ "machine": null,
+ "region": [
+  "core",
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "ball slam"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-toes-to-bar"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 278,
+  "height": 614,
+  "thumb": "images/community-ball-slam/thumb.webp",
+  "card": "images/community-ball-slam/card.webp",
+  "start": "images/community-ball-slam/start.webp",
+  "end": "images/community-ball-slam/end.webp",
+  "between": [
+   "images/community-ball-slam/between-1.webp",
+   "images/community-ball-slam/between-2.webp",
+   "images/community-ball-slam/between-3.webp",
+   "images/community-ball-slam/between-4.webp",
+   "images/community-ball-slam/between-5.webp"
+  ],
+  "animation": "images/community-ball-slam/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-ball-slam",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

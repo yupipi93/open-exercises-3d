@@ -1,0 +1,252 @@
+{
+ "id": "community-sumo-deadlift-high-pull",
+ "name": {
+  "en": "Sumo Deadlift High Pull",
+  "es": "Sumo deadlift high pull (SDHP)",
+  "fr": "Soulevé de terre sumo avec tirage haut",
+  "de": "Sumo-Kreuzheben mit hohem Zug",
+  "it": "Stacco sumo con tirata alta",
+  "pt": "Levantamento terra sumô com puxada alta"
+ },
+ "steps": {
+  "en": [
+   "Stand very wide with your hands together in the middle of the bar.",
+   "Push the floor away with a flat back and your knees out.",
+   "Extend your hips hard.",
+   "Then pull your elbows up with the bar close to your body.",
+   "Lower in order: arms, hips and knees. If your shoulder hurts, raise your elbows less."
+  ],
+  "es": [
+   "Pies muy abiertos y manos juntas en el centro de la barra.",
+   "Empuja el suelo con la espalda plana y las rodillas hacia fuera.",
+   "Extiende la cadera de golpe.",
+   "Después tira de los codos hacia arriba, con la barra pegada al cuerpo.",
+   "Baja por orden: brazos, cadera y rodillas. Si te molesta el hombro, no subas tanto los codos."
+  ],
+  "fr": [
+   "Écarte beaucoup les pieds, mains rapprochées au milieu de la barre.",
+   "Pousse le sol, dos plat et genoux vers l'extérieur.",
+   "Tends les hanches d'un coup.",
+   "Puis tire les coudes vers le haut, la barre près du corps.",
+   "Redescends dans l'ordre : bras, hanches et genoux. Si l'épaule fait mal, monte moins les coudes."
+  ],
+  "de": [
+   "Steh sehr breit, die Hände eng in der Mitte der Stange.",
+   "Drück den Boden weg, der Rücken flach und die Knie nach außen.",
+   "Streck die Hüfte schnell.",
+   "Zieh dann die Ellbogen nach oben, die Stange nah am Körper.",
+   "Senke der Reihe nach: Arme, Hüfte und Knie. Wenn die Schulter schmerzt, heb die Ellbogen weniger."
+  ],
+  "it": [
+   "Piedi molto larghi e mani vicine al centro del bilanciere.",
+   "Spingi il pavimento con la schiena piatta e le ginocchia in fuori.",
+   "Estendi le anche di colpo.",
+   "Poi tira i gomiti verso l'alto, con il bilanciere vicino al corpo.",
+   "Scendi in ordine: braccia, anche e ginocchia. Se la spalla fa male, alza meno i gomiti."
+  ],
+  "pt": [
+   "Pés bem abertos e mãos juntas no centro da barra.",
+   "Empurre o chão com as costas retas e os joelhos para fora.",
+   "Estenda o quadril com força.",
+   "Depois puxe os cotovelos para cima, com a barra perto do corpo.",
+   "Desça em ordem: braços, quadril e joelhos. Se o ombro doer, suba menos os cotovelos."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "adductors",
+   "hamstrings"
+  ],
+  "groups": {
+   "adductors": 0.5,
+   "glutes": 0.8,
+   "hamstrings": 0.5,
+   "quads": 0.8,
+   "shoulders": 0.6,
+   "traps": 0.8
+  },
+  "shares": {
+   "glute_max": 0.8,
+   "rectus_femoris": 0.8,
+   "traps_upper": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "delt_side": 0.6,
+   "adductor_longus": 0.5,
+   "adductor_magnus": 0.5,
+   "biceps_femoris": 0.5,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "upright row"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-170",
+  "everkinetic-395",
+  "everkinetic-72"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 580,
+  "height": 614,
+  "thumb": "images/community-sumo-deadlift-high-pull/thumb.webp",
+  "card": "images/community-sumo-deadlift-high-pull/card.webp",
+  "start": "images/community-sumo-deadlift-high-pull/start.webp",
+  "end": "images/community-sumo-deadlift-high-pull/end.webp",
+  "between": [
+   "images/community-sumo-deadlift-high-pull/between-1.webp",
+   "images/community-sumo-deadlift-high-pull/between-2.webp",
+   "images/community-sumo-deadlift-high-pull/between-3.webp",
+   "images/community-sumo-deadlift-high-pull/between-4.webp",
+   "images/community-sumo-deadlift-high-pull/between-5.webp"
+  ],
+  "animation": "images/community-sumo-deadlift-high-pull/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-sumo-deadlift-high-pull",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

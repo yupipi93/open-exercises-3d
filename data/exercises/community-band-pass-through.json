@@ -1,0 +1,239 @@
+{
+ "id": "community-band-pass-through",
+ "name": {
+  "en": "Band Pass-Through",
+  "es": "Band pass-through (pase de hombros)",
+  "fr": "Passage d'épaules avec bande",
+  "de": "Schulterdurchzug mit Band",
+  "it": "Passaggio delle spalle con elastico",
+  "pt": "Passagem de ombros com faixa"
+ },
+ "steps": {
+  "en": [
+   "Hold a band or a stick with a very wide grip in front of your hips.",
+   "Raise it with straight arms until it passes over your head.",
+   "Continue behind you as far as you can without bending your elbows.",
+   "Come back the same way, slowly.",
+   "If it hurts or your elbows bend, widen your grip."
+  ],
+  "es": [
+   "Coge una banda o un palo con agarre muy ancho, delante de la cadera.",
+   "Súbelo con los brazos estirados hasta pasar por encima de la cabeza.",
+   "Sigue hacia atrás hasta donde llegues sin doblar los codos.",
+   "Vuelve por el mismo camino, despacio.",
+   "Si duele o doblas los codos, abre más el agarre."
+  ],
+  "fr": [
+   "Tiens une bande ou un bâton en prise très large devant les hanches.",
+   "Lève-le bras tendus jusqu'à le passer au-dessus de la tête.",
+   "Continue derrière toi aussi loin que possible sans plier les coudes.",
+   "Reviens par le même chemin, lentement.",
+   "Si tu as mal ou si tes coudes plient, élargis la prise."
+  ],
+  "de": [
+   "Halte ein Band oder einen Stab sehr weit gefasst vor der Hüfte.",
+   "Hebe es mit gestreckten Armen, bis es über dem Kopf ist.",
+   "Führe es nach hinten weiter, so weit es ohne Beugen der Ellbogen geht.",
+   "Komm auf dem gleichen Weg langsam zurück.",
+   "Wenn es schmerzt oder die Ellbogen beugen, greife weiter."
+  ],
+  "it": [
+   "Tieni un elastico o un bastone con presa molto larga davanti alle anche.",
+   "Alzalo a braccia tese fin sopra la testa.",
+   "Continua dietro di te fin dove arrivi senza piegare i gomiti.",
+   "Torna per la stessa via, lentamente.",
+   "Se fa male o pieghi i gomiti, allarga la presa."
+  ],
+  "pt": [
+   "Segure uma faixa ou um bastão com pegada bem aberta à frente do quadril.",
+   "Levante com os braços estendidos até passar por cima da cabeça.",
+   "Continue para trás até onde conseguir sem dobrar os cotovelos.",
+   "Volte pelo mesmo caminho, devagar.",
+   "Se doer ou os cotovelos dobrarem, abra mais a pegada."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "lats"
+  ],
+  "groups": {
+   "chest": 0.3,
+   "lats": 0.2,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "delt_front": 0.5,
+   "infraspinatus": 0.4,
+   "teres_minor": 0.4,
+   "pec_lower": 0.3,
+   "pec_upper": 0.3,
+   "latissimus": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "circle"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-arm-circles",
+  "community-shoulder-cars",
+  "community-pec-wall-stretch"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 494,
+  "height": 614,
+  "thumb": "images/community-band-pass-through/thumb.webp",
+  "card": "images/community-band-pass-through/card.webp",
+  "start": "images/community-band-pass-through/start.webp",
+  "end": "images/community-band-pass-through/end.webp",
+  "between": [
+   "images/community-band-pass-through/between-1.webp",
+   "images/community-band-pass-through/between-2.webp",
+   "images/community-band-pass-through/between-3.webp",
+   "images/community-band-pass-through/between-4.webp",
+   "images/community-band-pass-through/between-5.webp"
+  ],
+  "animation": "images/community-band-pass-through/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-band-pass-through",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

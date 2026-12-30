@@ -1,0 +1,243 @@
+{
+ "id": "community-low-ring-transition",
+ "name": {
+  "en": "Low Ring Muscle-Up Transition",
+  "es": "Transición en anillas bajas",
+  "fr": "Transition de muscle-up aux anneaux bas",
+  "de": "Muscle-up-Übergang an tiefen Ringen",
+  "it": "Transizione del muscle-up agli anelli bassi",
+  "pt": "Transição de muscle-up em argolas baixas"
+ },
+ "steps": {
+  "en": [
+   "Set the rings at chest height and sit under them with your feet on the floor.",
+   "Pull the rings to your chest with a false grip.",
+   "Bring your chest over your hands with the rings close to your body.",
+   "Push until your arms are straight.",
+   "Help with your legs as much as you need and lower slowly."
+  ],
+  "es": [
+   "Pon las anillas a la altura del pecho y siéntate debajo, con los pies apoyados.",
+   "Tira de las anillas hacia el pecho, con agarre falso.",
+   "Pasa el pecho por encima de las manos, con las anillas pegadas al cuerpo.",
+   "Empuja hasta estirar los brazos.",
+   "Ayúdate con las piernas lo que necesites y baja despacio."
+  ],
+  "fr": [
+   "Règle les anneaux à hauteur de poitrine et assieds-toi dessous, pieds au sol.",
+   "Tire les anneaux vers la poitrine en fausse prise.",
+   "Passe la poitrine au-dessus des mains, anneaux près du corps.",
+   "Pousse jusqu'à tendre les bras.",
+   "Aide-toi des jambes autant que nécessaire et redescends lentement."
+  ],
+  "de": [
+   "Häng die Ringe auf Brusthöhe und setz dich darunter, die Füße am Boden.",
+   "Zieh die Ringe im falschen Griff zur Brust.",
+   "Bring die Brust über die Hände, die Ringe nah am Körper.",
+   "Drück, bis die Arme gestreckt sind.",
+   "Hilf mit den Beinen so viel wie nötig und senke dich langsam."
+  ],
+  "it": [
+   "Metti gli anelli all'altezza del petto e siediti sotto, con i piedi a terra.",
+   "Tira gli anelli verso il petto con falsa presa.",
+   "Porta il petto sopra le mani, con gli anelli vicini al corpo.",
+   "Spingi fino a distendere le braccia.",
+   "Aiutati con le gambe quanto ti serve e scendi lentamente."
+  ],
+  "pt": [
+   "Coloque as argolas na altura do peito e sente-se embaixo, com os pés no chão.",
+   "Puxe as argolas até o peito com pegada falsa.",
+   "Passe o peito por cima das mãos, com as argolas perto do corpo.",
+   "Empurre até estender os braços.",
+   "Ajude com as pernas o quanto precisar e desça devagar."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "chest",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "triceps"
+  ],
+  "groups": {
+   "biceps": 0.5,
+   "chest": 0.7,
+   "lats": 0.7,
+   "triceps": 0.5
+  },
+  "shares": {
+   "latissimus": 0.7,
+   "pec_lower": 0.7,
+   "pec_upper": 0.7,
+   "biceps_brachii": 0.5,
+   "triceps_lateral": 0.5,
+   "triceps_long": 0.5
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "muscle-up"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-ring-muscle-up",
+  "everkinetic-222",
+  "everkinetic-282"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 264,
+  "height": 614,
+  "thumb": "images/community-low-ring-transition/thumb.webp",
+  "card": "images/community-low-ring-transition/card.webp",
+  "start": "images/community-low-ring-transition/start.webp",
+  "end": "images/community-low-ring-transition/end.webp",
+  "between": [
+   "images/community-low-ring-transition/between-1.webp",
+   "images/community-low-ring-transition/between-2.webp",
+   "images/community-low-ring-transition/between-3.webp",
+   "images/community-low-ring-transition/between-4.webp",
+   "images/community-low-ring-transition/between-5.webp"
+  ],
+  "animation": "images/community-low-ring-transition/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-low-ring-transition",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}
