@@ -29,6 +29,13 @@ English and Spanish (`project`, written with AI help), muscles, equipment and li
 and steps were translated from the English by an AI model (`machine`). Their pictures are made like all the others, from the same posed
 model, under the same licence.
 
+## Community exercises
+
+Exercises sent by contributors have ids `community-<name>` and `origin.source` `community`. The first 54 (warm-up, mobility and CrossFit
+movements) come from [dmontil](https://github.com/dmontil). Their pictures were made with a separate program, not with the one of gym-week:
+a closed skin computed over Z-Anatomy, posed, coloured and lit to match this collection. Their names and steps in the six full languages were
+written by an AI model and are marked `machine`. Their muscle values are estimates.
+
 ## Texts under 3.0 in a 4.0 collection
 
 CC BY-SA 3.0 texts are here unchanged in wording and stay under 3.0: their records say `CC-BY-SA-3.0`, and the licence is in

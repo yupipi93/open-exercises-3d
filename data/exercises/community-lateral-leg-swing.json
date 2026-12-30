@@ -1,0 +1,229 @@
+{
+ "id": "community-lateral-leg-swing",
+ "name": {
+  "en": "Lateral Leg Swing",
+  "es": "Balanceo lateral de pierna",
+  "fr": "Balancement latéral de jambe",
+  "de": "Seitliches Beinschwingen",
+  "it": "Slancio laterale della gamba",
+  "pt": "Balanço lateral da perna"
+ },
+ "steps": {
+  "en": [
+   "Put your hands on a wall.",
+   "Swing one loose leg out to the side.",
+   "Let it pass in front of the other one.",
+   "Do not turn your trunk. Go a little higher each time and change legs."
+  ],
+  "es": [
+   "Apoya las manos en una pared.",
+   "Balancea una pierna hacia fuera, suelta.",
+   "Déjala pasar por delante de la otra.",
+   "No gires el tronco. Sube la altura poco a poco y cambia de pierna."
+  ],
+  "fr": [
+   "Pose les mains sur un mur.",
+   "Balance une jambe souple vers l'extérieur.",
+   "Laisse-la passer devant l'autre.",
+   "Ne tourne pas le tronc. Monte un peu plus à chaque fois et change de jambe."
+  ],
+  "de": [
+   "Stütz die Hände an eine Wand.",
+   "Schwing ein lockeres Bein zur Seite.",
+   "Lass es vor dem anderen vorbeischwingen.",
+   "Dreh den Rumpf nicht. Schwing jedes Mal etwas höher und wechsle das Bein."
+  ],
+  "it": [
+   "Appoggia le mani al muro.",
+   "Fai oscillare una gamba sciolta verso l'esterno.",
+   "Lasciala passare davanti all'altra.",
+   "Non ruotare il tronco. Sali un po' di più ogni volta e cambia gamba."
+  ],
+  "pt": [
+   "Apoie as mãos em uma parede.",
+   "Balance uma perna solta para fora.",
+   "Deixe-a passar na frente da outra.",
+   "Não gire o tronco. Suba um pouco mais a cada vez e troque de perna."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "groups": {
+   "adductors": 0.5,
+   "glutes": 0.5,
+   "quads": 0.2
+  },
+  "shares": {
+   "adductor_longus": 0.5,
+   "adductor_magnus": 0.5,
+   "glute_med": 0.5,
+   "iliopsoas": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "leg swing"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "community-hip-90-90"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 330,
+  "height": 614,
+  "thumb": "images/community-lateral-leg-swing/thumb.webp",
+  "card": "images/community-lateral-leg-swing/card.webp",
+  "start": "images/community-lateral-leg-swing/start.webp",
+  "end": "images/community-lateral-leg-swing/end.webp",
+  "between": [
+   "images/community-lateral-leg-swing/between-1.webp",
+   "images/community-lateral-leg-swing/between-2.webp",
+   "images/community-lateral-leg-swing/between-3.webp",
+   "images/community-lateral-leg-swing/between-4.webp",
+   "images/community-lateral-leg-swing/between-5.webp"
+  ],
+  "animation": "images/community-lateral-leg-swing/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-lateral-leg-swing",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

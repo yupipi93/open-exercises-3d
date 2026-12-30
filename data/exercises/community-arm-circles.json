@@ -1,0 +1,237 @@
+{
+ "id": "community-arm-circles",
+ "name": {
+  "en": "Arm Circles",
+  "es": "Círculos de brazos",
+  "fr": "Cercles de bras",
+  "de": "Armkreisen",
+  "it": "Cerchi con le braccia",
+  "pt": "Círculos com os braços"
+ },
+ "steps": {
+  "en": [
+   "Stand with your arms out to the sides.",
+   "Draw circles with straight arms.",
+   "Start small and make the circle bigger.",
+   "Halfway through, change direction."
+  ],
+  "es": [
+   "De pie, abre los brazos en cruz.",
+   "Dibuja círculos con los brazos estirados.",
+   "Empieza pequeño y ve agrandando el círculo.",
+   "A mitad de tiempo, cambia el sentido."
+  ],
+  "fr": [
+   "Debout, ouvre les bras sur les côtés.",
+   "Dessine des cercles, bras tendus.",
+   "Commence petit et agrandis le cercle.",
+   "À la moitié du temps, change de sens."
+  ],
+  "de": [
+   "Steh mit seitlich ausgestreckten Armen.",
+   "Zeichne Kreise mit gestreckten Armen.",
+   "Fang klein an und mach den Kreis größer.",
+   "Wechsle nach der Hälfte die Richtung."
+  ],
+  "it": [
+   "In piedi, apri le braccia ai lati.",
+   "Disegna dei cerchi a braccia tese.",
+   "Comincia piccolo e allarga il cerchio.",
+   "A metà del tempo, cambia senso."
+  ],
+  "pt": [
+   "Em pé, abra os braços para os lados.",
+   "Desenhe círculos com os braços estendidos.",
+   "Comece pequeno e aumente o círculo.",
+   "Na metade do tempo, mude o sentido."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 0.5,
+   "traps": 0.2
+  },
+  "shares": {
+   "delt_side": 0.5,
+   "infraspinatus": 0.2,
+   "teres_minor": 0.2,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "circle"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-shoulder-cars",
+  "community-band-pass-through",
+  "community-thread-the-needle"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 576,
+  "height": 614,
+  "thumb": "images/community-arm-circles/thumb.webp",
+  "card": "images/community-arm-circles/card.webp",
+  "start": "images/community-arm-circles/start.webp",
+  "end": "images/community-arm-circles/end.webp",
+  "between": [
+   "images/community-arm-circles/between-1.webp",
+   "images/community-arm-circles/between-2.webp",
+   "images/community-arm-circles/between-3.webp",
+   "images/community-arm-circles/between-4.webp",
+   "images/community-arm-circles/between-5.webp"
+  ],
+  "back": [
+   "images/community-arm-circles/back-1.webp",
+   "images/community-arm-circles/back-2.webp",
+   "images/community-arm-circles/back-3.webp",
+   "images/community-arm-circles/back-4.webp",
+   "images/community-arm-circles/back-5.webp"
+  ],
+  "cycle": 1.9,
+  "animation": "images/community-arm-circles/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-arm-circles",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

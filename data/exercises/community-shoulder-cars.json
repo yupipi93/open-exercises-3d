@@ -1,0 +1,243 @@
+{
+ "id": "community-shoulder-cars",
+ "name": {
+  "en": "Shoulder CARs",
+  "es": "Círculos de hombro (CARs)",
+  "fr": "Rotations contrôlées de l'épaule (CARs)",
+  "de": "Kontrollierte Schulterkreise (CARs)",
+  "it": "Rotazioni controllate della spalla (CARs)",
+  "pt": "Rotações controladas do ombro (CARs)"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with your abs tight and your ribs down.",
+   "Raise one straight arm in front of you until it points up.",
+   "Rotate the shoulder and continue the circle behind you without moving your trunk.",
+   "Come back down slowly. Make the circle as big as you can without pain.",
+   "Do all the reps, then change arms."
+  ],
+  "es": [
+   "De pie, con el abdomen firme y las costillas abajo.",
+   "Sube un brazo estirado por delante hasta arriba del todo.",
+   "Gira el hombro y sigue el círculo por detrás, sin mover el tronco.",
+   "Vuelve abajo despacio. Haz el círculo tan grande como puedas sin dolor.",
+   "Termina las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Tiens-toi debout, abdos serrés et côtes basses.",
+   "Lève un bras tendu devant toi jusqu'à ce qu'il pointe vers le haut.",
+   "Tourne l'épaule et continue le cercle derrière toi sans bouger le tronc.",
+   "Redescends lentement. Fais le plus grand cercle possible sans douleur.",
+   "Fais toutes les répétitions, puis change de bras."
+  ],
+  "de": [
+   "Steh aufrecht, Bauch fest und Rippen unten.",
+   "Hebe einen gestreckten Arm nach vorn, bis er nach oben zeigt.",
+   "Drehe die Schulter und führe den Kreis hinter dir weiter, ohne den Rumpf zu bewegen.",
+   "Senke den Arm langsam. Mach den Kreis so groß, wie es ohne Schmerz geht.",
+   "Mache alle Wiederholungen, dann wechsle den Arm."
+  ],
+  "it": [
+   "Stai in piedi, addome attivo e costole basse.",
+   "Alza un braccio teso davanti a te finché punta verso l'alto.",
+   "Ruota la spalla e continua il cerchio dietro di te senza muovere il tronco.",
+   "Torna giù lentamente. Fai il cerchio più ampio possibile senza dolore.",
+   "Fai tutte le ripetizioni, poi cambia braccio."
+  ],
+  "pt": [
+   "Fique em pé, com o abdômen firme e as costelas para baixo.",
+   "Levante um braço estendido à frente até apontar para cima.",
+   "Gire o ombro e continue o círculo por trás, sem mover o tronco.",
+   "Desça devagar. Faça o maior círculo possível sem dor.",
+   "Faça todas as repetições e troque de braço."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 0.5,
+   "traps": 0.2
+  },
+  "shares": {
+   "infraspinatus": 0.5,
+   "teres_minor": 0.5,
+   "delt_front": 0.4,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "circle"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "community-arm-circles",
+  "community-band-pass-through",
+  "community-thread-the-needle"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 338,
+  "height": 614,
+  "thumb": "images/community-shoulder-cars/thumb.webp",
+  "card": "images/community-shoulder-cars/card.webp",
+  "start": "images/community-shoulder-cars/start.webp",
+  "end": "images/community-shoulder-cars/end.webp",
+  "between": [
+   "images/community-shoulder-cars/between-1.webp",
+   "images/community-shoulder-cars/between-2.webp",
+   "images/community-shoulder-cars/between-3.webp",
+   "images/community-shoulder-cars/between-4.webp",
+   "images/community-shoulder-cars/between-5.webp"
+  ],
+  "back": [
+   "images/community-shoulder-cars/back-1.webp",
+   "images/community-shoulder-cars/back-2.webp",
+   "images/community-shoulder-cars/back-3.webp",
+   "images/community-shoulder-cars/back-4.webp",
+   "images/community-shoulder-cars/back-5.webp"
+  ],
+  "cycle": 4.2,
+  "animation": "images/community-shoulder-cars/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-shoulder-cars",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

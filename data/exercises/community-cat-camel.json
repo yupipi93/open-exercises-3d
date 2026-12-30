@@ -1,0 +1,231 @@
+{
+ "id": "community-cat-camel",
+ "name": {
+  "en": "Cat-Camel",
+  "es": "Cat-camel (gato-camello)",
+  "fr": "Chat-chameau",
+  "de": "Katze-Kamel",
+  "it": "Gatto-cammello",
+  "pt": "Gato-camelo"
+ },
+ "steps": {
+  "en": [
+   "Get on your hands and knees with your hands under your shoulders and your knees under your hips.",
+   "Breathe in, lower your belly and look ahead.",
+   "Breathe out, round your back and tuck your head.",
+   "Move slowly, one vertebra at a time."
+  ],
+  "es": [
+   "Ponte a cuatro apoyos, con las manos bajo los hombros y las rodillas bajo la cadera.",
+   "Coge aire, baja el ombligo y mira al frente.",
+   "Suelta el aire, redondea la espalda y mete la cabeza.",
+   "Muévete despacio, vértebra a vértebra."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes, mains sous les épaules et genoux sous les hanches.",
+   "Inspire, descends le ventre et regarde devant.",
+   "Expire, arrondis le dos et rentre la tête.",
+   "Bouge lentement, vertèbre après vertèbre."
+  ],
+  "de": [
+   "Geh in den Vierfüßlerstand, Hände unter den Schultern und Knie unter der Hüfte.",
+   "Atme ein, senke den Bauch und schau nach vorn.",
+   "Atme aus, runde den Rücken und nimm den Kopf nach innen.",
+   "Bewege dich langsam, Wirbel für Wirbel."
+  ],
+  "it": [
+   "Mettiti a quattro zampe, mani sotto le spalle e ginocchia sotto le anche.",
+   "Inspira, abbassa la pancia e guarda avanti.",
+   "Espira, arrotonda la schiena e porta dentro la testa.",
+   "Muoviti lentamente, una vertebra alla volta."
+  ],
+  "pt": [
+   "Fique em quatro apoios, com as mãos sob os ombros e os joelhos sob o quadril.",
+   "Inspire, baixe a barriga e olhe para a frente.",
+   "Expire, arredonde as costas e recolha a cabeça.",
+   "Mova-se devagar, uma vértebra de cada vez."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "abs",
+   "traps"
+  ],
+  "groups": {
+   "abs": 0.3,
+   "lower_back": 0.5,
+   "traps": 0.2
+  },
+  "shares": {
+   "erector_spinae": 0.5,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "traps_middle": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "spinal flexion/extension"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-foam-roller-extension"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 418,
+  "thumb": "images/community-cat-camel/thumb.webp",
+  "card": "images/community-cat-camel/card.webp",
+  "start": "images/community-cat-camel/start.webp",
+  "end": "images/community-cat-camel/end.webp",
+  "between": [
+   "images/community-cat-camel/between-1.webp",
+   "images/community-cat-camel/between-2.webp",
+   "images/community-cat-camel/between-3.webp",
+   "images/community-cat-camel/between-4.webp",
+   "images/community-cat-camel/between-5.webp"
+  ],
+  "animation": "images/community-cat-camel/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-cat-camel",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

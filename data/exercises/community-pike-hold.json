@@ -1,0 +1,233 @@
+{
+ "id": "community-pike-hold",
+ "name": {
+  "en": "Pike Hold on a Box",
+  "es": "Pike hold (pica mantenida)",
+  "fr": "Position carpée maintenue sur caisse",
+  "de": "Pike-Halten am Kasten",
+  "it": "Tenuta in pike sul box",
+  "pt": "Pike mantido na caixa"
+ },
+ "steps": {
+  "en": [
+   "Put your feet on a box or a bench and your hands on the floor.",
+   "Walk your hands towards the box until your hips are over your shoulders.",
+   "Push the floor with straight elbows.",
+   "Look at your feet and breathe.",
+   "To make it easier, leave your feet on the floor."
+  ],
+  "es": [
+   "Apoya los pies en un cajón o un banco y las manos en el suelo.",
+   "Camina con las manos hacia el cajón hasta que la cadera quede encima de los hombros.",
+   "Empuja el suelo, con los codos estirados.",
+   "Mira hacia los pies y respira.",
+   "Para hacerlo más fácil, deja los pies en el suelo."
+  ],
+  "fr": [
+   "Pose les pieds sur une caisse ou un banc et les mains au sol.",
+   "Avance les mains vers la caisse jusqu'à ce que les hanches soient au-dessus des épaules.",
+   "Pousse le sol, coudes tendus.",
+   "Regarde tes pieds et respire.",
+   "Pour simplifier, laisse les pieds au sol."
+  ],
+  "de": [
+   "Stell die Füße auf einen Kasten oder eine Bank und die Hände auf den Boden.",
+   "Wandere mit den Händen zum Kasten, bis die Hüfte über den Schultern ist.",
+   "Drück mit gestreckten Ellbogen in den Boden.",
+   "Schau zu den Füßen und atme.",
+   "Leichter wird es, wenn die Füße am Boden bleiben."
+  ],
+  "it": [
+   "Metti i piedi su un box o una panca e le mani a terra.",
+   "Cammina con le mani verso il box finché le anche sono sopra le spalle.",
+   "Spingi il pavimento a gomiti tesi.",
+   "Guarda i piedi e respira.",
+   "Per renderlo più facile, lascia i piedi a terra."
+  ],
+  "pt": [
+   "Coloque os pés em uma caixa ou um banco e as mãos no chão.",
+   "Caminhe com as mãos em direção à caixa até o quadril ficar sobre os ombros.",
+   "Empurre o chão com os cotovelos estendidos.",
+   "Olhe para os pés e respire.",
+   "Para facilitar, deixe os pés no chão."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "traps",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.3,
+   "shoulders": 0.8,
+   "traps": 0.4,
+   "triceps": 0.5
+  },
+  "shares": {
+   "delt_front": 0.8,
+   "delt_side": 0.6,
+   "triceps_lateral": 0.5,
+   "triceps_long": 0.5,
+   "traps_upper": 0.4,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "isometric hold"
+ },
+ "one_side": false,
+ "hold": true,
+ "similar": [
+  "community-wall-handstand",
+  "gw-thumb-isometric",
+  "wger-454"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 580,
+  "height": 614,
+  "thumb": "images/community-pike-hold/thumb.webp",
+  "card": "images/community-pike-hold/card.webp",
+  "still": "images/community-pike-hold/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-pike-hold",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

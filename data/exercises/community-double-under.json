@@ -1,0 +1,259 @@
+{
+ "id": "community-double-under",
+ "name": {
+  "en": "Double Under",
+  "es": "Double-unders (saltos dobles)",
+  "fr": "Double saut à la corde",
+  "de": "Double Under",
+  "it": "Doppio salto con la corda",
+  "pt": "Salto duplo de corda"
+ },
+ "steps": {
+  "en": [
+   "Keep your elbows close and your hands a little in front of your hips.",
+   "Jump straight up, a little higher than for a single jump.",
+   "Turn the rope with your wrists so that it passes under your feet twice.",
+   "Land softly on the balls of your feet.",
+   "If you cannot do them yet, do single jumps."
+  ],
+  "es": [
+   "Codos cerca del cuerpo y manos un poco por delante de la cadera.",
+   "Salta recto y algo más alto que en un salto simple.",
+   "Gira la cuerda con las muñecas para que pase dos veces por debajo de los pies.",
+   "Cae suave con la parte delantera del pie.",
+   "Si no te salen, haz saltos simples."
+  ],
+  "fr": [
+   "Garde les coudes près du corps et les mains un peu devant les hanches.",
+   "Saute à la verticale, un peu plus haut que pour un saut simple.",
+   "Tourne la corde avec les poignets pour qu'elle passe deux fois sous les pieds.",
+   "Atterris en douceur sur l'avant des pieds.",
+   "Si tu n'y arrives pas encore, fais des sauts simples."
+  ],
+  "de": [
+   "Halte die Ellbogen nah am Körper und die Hände etwas vor der Hüfte.",
+   "Spring gerade nach oben, etwas höher als beim einfachen Sprung.",
+   "Dreh das Seil aus den Handgelenken, sodass es zweimal unter den Füßen durchgeht.",
+   "Lande weich auf den Fußballen.",
+   "Wenn es noch nicht klappt, mach einfache Sprünge."
+  ],
+  "it": [
+   "Tieni i gomiti vicini e le mani un po' davanti alle anche.",
+   "Salta in verticale, un po' più in alto che in un salto singolo.",
+   "Gira la corda con i polsi in modo che passi due volte sotto i piedi.",
+   "Atterra morbido sull'avampiede.",
+   "Se non ti riesce ancora, fai salti singoli."
+  ],
+  "pt": [
+   "Mantenha os cotovelos perto do corpo e as mãos um pouco à frente do quadril.",
+   "Salte reto, um pouco mais alto que no salto simples.",
+   "Gire a corda com os punhos para que passe duas vezes sob os pés.",
+   "Aterrisse suave na parte da frente dos pés.",
+   "Se ainda não conseguir, faça saltos simples."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "quads",
+   "forearms",
+   "shoulders"
+  ],
+  "groups": {
+   "calves": 0.8,
+   "forearms": 0.3,
+   "quads": 0.4,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "gastrocnemius": 0.8,
+   "soleus": 0.7,
+   "rectus_femoris": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4,
+   "delt_side": 0.3,
+   "finger_flexors": 0.3,
+   "wrist_flexors": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "rope jump"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 362,
+  "height": 614,
+  "thumb": "images/community-double-under/thumb.webp",
+  "card": "images/community-double-under/card.webp",
+  "start": "images/community-double-under/start.webp",
+  "end": "images/community-double-under/end.webp",
+  "between": [
+   "images/community-double-under/between-1.webp",
+   "images/community-double-under/between-2.webp",
+   "images/community-double-under/between-3.webp",
+   "images/community-double-under/between-4.webp",
+   "images/community-double-under/between-5.webp",
+   "images/community-double-under/between-6.webp",
+   "images/community-double-under/between-7.webp",
+   "images/community-double-under/between-8.webp",
+   "images/community-double-under/between-9.webp",
+   "images/community-double-under/between-10.webp",
+   "images/community-double-under/between-11.webp"
+  ],
+  "back": [
+   "images/community-double-under/back-1.webp",
+   "images/community-double-under/back-2.webp",
+   "images/community-double-under/back-3.webp",
+   "images/community-double-under/back-4.webp",
+   "images/community-double-under/back-5.webp",
+   "images/community-double-under/back-6.webp",
+   "images/community-double-under/back-7.webp",
+   "images/community-double-under/back-8.webp",
+   "images/community-double-under/back-9.webp",
+   "images/community-double-under/back-10.webp",
+   "images/community-double-under/back-11.webp"
+  ],
+  "cycle": 0.95,
+  "animation": "images/community-double-under/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-double-under",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

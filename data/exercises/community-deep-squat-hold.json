@@ -1,0 +1,222 @@
+{
+ "id": "community-deep-squat-hold",
+ "name": {
+  "en": "Deep Squat Hold",
+  "es": "Sentadilla profunda mantenida",
+  "fr": "Squat profond maintenu",
+  "de": "Gehaltene tiefe Kniebeuge",
+  "it": "Squat profondo mantenuto",
+  "pt": "Agachamento profundo mantido"
+ },
+ "steps": {
+  "en": [
+   "Go down to the deepest squat you can control with your heels on the floor.",
+   "Put your hands together and push your knees out with your elbows.",
+   "Lift your chest and breathe.",
+   "If your heels come up, hold on to something firm."
+  ],
+  "es": [
+   "Baja a la sentadilla más profunda que controles, con los talones en el suelo.",
+   "Junta las manos y empuja las rodillas hacia fuera con los codos.",
+   "Saca pecho y respira.",
+   "Si se levantan los talones, agárrate a algo firme."
+  ],
+  "fr": [
+   "Descends dans le squat le plus profond que tu contrôles, talons au sol.",
+   "Joins les mains et pousse les genoux vers l'extérieur avec les coudes.",
+   "Sors la poitrine et respire.",
+   "Si tes talons se lèvent, tiens-toi à quelque chose de solide."
+  ],
+  "de": [
+   "Geh in die tiefste Kniebeuge, die du kontrollierst, die Fersen am Boden.",
+   "Leg die Hände zusammen und drück die Knie mit den Ellbogen nach außen.",
+   "Hebe die Brust und atme.",
+   "Wenn die Fersen abheben, halte dich an etwas Festem fest."
+  ],
+  "it": [
+   "Scendi nello squat più profondo che controlli, con i talloni a terra.",
+   "Unisci le mani e spingi le ginocchia in fuori con i gomiti.",
+   "Apri il petto e respira.",
+   "Se i talloni si sollevano, tieniti a qualcosa di stabile."
+  ],
+  "pt": [
+   "Desça ao agachamento mais profundo que controlar, com os calcanhares no chão.",
+   "Junte as mãos e empurre os joelhos para fora com os cotovelos.",
+   "Abra o peito e respire.",
+   "Se os calcanhares subirem, segure-se em algo firme."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "groups": {
+   "adductors": 0.5,
+   "calves": 0.3,
+   "glutes": 0.5
+  },
+  "shares": {
+   "adductor_longus": 0.5,
+   "adductor_magnus": 0.5,
+   "glute_max": 0.5,
+   "soleus": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "squat"
+ },
+ "one_side": false,
+ "hold": true,
+ "similar": [
+  "community-squat-to-stand",
+  "everkinetic-485",
+  "everkinetic-881"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 378,
+  "height": 614,
+  "thumb": "images/community-deep-squat-hold/thumb.webp",
+  "card": "images/community-deep-squat-hold/card.webp",
+  "still": "images/community-deep-squat-hold/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-deep-squat-hold",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

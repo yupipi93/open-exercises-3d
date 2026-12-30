@@ -1,0 +1,231 @@
+{
+ "id": "community-sleeper-stretch",
+ "name": {
+  "en": "Sleeper Stretch",
+  "es": "Sleeper stretch",
+  "fr": "Étirement du dormeur",
+  "de": "Sleeper Stretch",
+  "it": "Sleeper stretch",
+  "pt": "Sleeper stretch"
+ },
+ "steps": {
+  "en": [
+   "Lie on your side with the lower arm in front and its elbow at 90 degrees.",
+   "Rest your head on a pillow.",
+   "With the other hand, push the wrist gently towards the floor.",
+   "Stop when you feel tension behind the shoulder, never pain.",
+   "Hold and change sides."
+  ],
+  "es": [
+   "Túmbate de lado, con el brazo de abajo delante y el codo a 90 grados.",
+   "Apoya la cabeza en una almohada.",
+   "Con la otra mano, empuja la muñeca hacia el suelo con suavidad.",
+   "Para al notar tensión detrás del hombro, nunca con dolor.",
+   "Mantén y cambia de lado."
+  ],
+  "fr": [
+   "Allonge-toi sur le côté, le bras du dessous devant toi et le coude à 90 degrés.",
+   "Pose la tête sur un oreiller.",
+   "Avec l'autre main, pousse doucement le poignet vers le sol.",
+   "Arrête-toi quand tu sens une tension derrière l'épaule, jamais une douleur.",
+   "Tiens et change de côté."
+  ],
+  "de": [
+   "Leg dich auf die Seite, den unteren Arm vor dir und den Ellbogen 90 Grad gebeugt.",
+   "Leg den Kopf auf ein Kissen.",
+   "Drück mit der anderen Hand das Handgelenk sanft zum Boden.",
+   "Stoppe, wenn du Spannung hinten an der Schulter spürst, nie bei Schmerz.",
+   "Halte und wechsle die Seite."
+  ],
+  "it": [
+   "Sdraiati su un fianco, con il braccio di sotto davanti e il gomito a 90 gradi.",
+   "Appoggia la testa su un cuscino.",
+   "Con l'altra mano spingi piano il polso verso il pavimento.",
+   "Fermati quando senti tensione dietro la spalla, mai dolore.",
+   "Mantieni e cambia lato."
+  ],
+  "pt": [
+   "Deite-se de lado, com o braço de baixo à frente e o cotovelo a 90 graus.",
+   "Apoie a cabeça em um travesseiro.",
+   "Com a outra mão, empurre o punho com suavidade em direção ao chão.",
+   "Pare ao sentir tensão atrás do ombro, nunca dor.",
+   "Segure e troque de lado."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [],
+  "groups": {
+   "shoulders": 0.6
+  },
+  "shares": {
+   "infraspinatus": 0.6,
+   "teres_minor": 0.6,
+   "delt_rear": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "internal rotation"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "everkinetic-149",
+  "wger-1582"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 216,
+  "thumb": "images/community-sleeper-stretch/thumb.webp",
+  "card": "images/community-sleeper-stretch/card.webp",
+  "start": "images/community-sleeper-stretch/start.webp",
+  "end": "images/community-sleeper-stretch/end.webp",
+  "between": [
+   "images/community-sleeper-stretch/between-1.webp",
+   "images/community-sleeper-stretch/between-2.webp",
+   "images/community-sleeper-stretch/between-3.webp",
+   "images/community-sleeper-stretch/between-4.webp",
+   "images/community-sleeper-stretch/between-5.webp"
+  ],
+  "animation": "images/community-sleeper-stretch/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-sleeper-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

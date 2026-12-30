@@ -1,0 +1,231 @@
+{
+ "id": "community-scap-pull-up",
+ "name": {
+  "en": "Scapular Pull-Up",
+  "es": "Scap pull-up",
+  "fr": "Traction scapulaire",
+  "de": "Schulterblatt-Klimmzug",
+  "it": "Trazione scapolare",
+  "pt": "Barra fixa escapular"
+ },
+ "steps": {
+  "en": [
+   "Hang from the bar with straight arms.",
+   "Without bending your elbows, move your shoulders away from your ears.",
+   "Your body rises only a few centimetres.",
+   "Hold for one second and lower with control."
+  ],
+  "es": [
+   "Cuélgate de la barra con los brazos estirados.",
+   "Sin doblar los codos, lleva los hombros lejos de las orejas.",
+   "El cuerpo sube solo unos centímetros.",
+   "Aguanta un segundo y baja con control."
+  ],
+  "fr": [
+   "Suspends-toi à la barre, bras tendus.",
+   "Sans plier les coudes, éloigne les épaules des oreilles.",
+   "Le corps ne monte que de quelques centimètres.",
+   "Tiens une seconde et redescends en contrôlant."
+  ],
+  "de": [
+   "Häng dich mit gestreckten Armen an die Stange.",
+   "Zieh die Schultern von den Ohren weg, ohne die Ellbogen zu beugen.",
+   "Der Körper steigt nur ein paar Zentimeter.",
+   "Halte eine Sekunde und senke dich kontrolliert."
+  ],
+  "it": [
+   "Appenditi alla sbarra con le braccia tese.",
+   "Senza piegare i gomiti, allontana le spalle dalle orecchie.",
+   "Il corpo sale solo di pochi centimetri.",
+   "Tieni un secondo e scendi con controllo."
+  ],
+  "pt": [
+   "Pendure-se na barra com os braços estendidos.",
+   "Sem dobrar os cotovelos, afaste os ombros das orelhas.",
+   "O corpo sobe só alguns centímetros.",
+   "Segure um segundo e desça com controle."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "forearms": 0.3,
+   "lats": 0.6,
+   "traps": 0.6
+  },
+  "shares": {
+   "latissimus": 0.6,
+   "traps_lower": 0.6,
+   "finger_flexors": 0.3,
+   "wrist_flexors": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hang"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-804",
+  "everkinetic-215",
+  "everkinetic-59"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 316,
+  "height": 614,
+  "thumb": "images/community-scap-pull-up/thumb.webp",
+  "card": "images/community-scap-pull-up/card.webp",
+  "start": "images/community-scap-pull-up/start.webp",
+  "end": "images/community-scap-pull-up/end.webp",
+  "between": [
+   "images/community-scap-pull-up/between-1.webp",
+   "images/community-scap-pull-up/between-2.webp",
+   "images/community-scap-pull-up/between-3.webp",
+   "images/community-scap-pull-up/between-4.webp",
+   "images/community-scap-pull-up/between-5.webp"
+  ],
+  "animation": "images/community-scap-pull-up/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-scap-pull-up",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "community-pec-wall-stretch",
+ "name": {
+  "en": "Wall Chest Stretch",
+  "es": "Pectoral en pared",
+  "fr": "Étirement des pectoraux au mur",
+  "de": "Brustdehnung an der Wand",
+  "it": "Allungamento del petto al muro",
+  "pt": "Alongamento do peito na parede"
+ },
+ "steps": {
+  "en": [
+   "Put your forearm on the edge of a wall with the elbow at shoulder height.",
+   "Step forward with the opposite foot.",
+   "Turn your chest towards the free side until you feel the stretch.",
+   "Keep the shoulder low and breathe. Change sides."
+  ],
+  "es": [
+   "Apoya el antebrazo en el borde de una pared, con el codo a la altura del hombro.",
+   "Da un paso adelante con el pie contrario.",
+   "Gira el pecho hacia el lado libre hasta notar el estiramiento.",
+   "Mantén el hombro bajo y respira. Cambia de lado."
+  ],
+  "fr": [
+   "Pose l'avant-bras sur l'angle d'un mur, le coude à hauteur d'épaule.",
+   "Avance le pied opposé d'un pas.",
+   "Tourne la poitrine vers le côté libre jusqu'à sentir l'étirement.",
+   "Garde l'épaule basse et respire. Change de côté."
+  ],
+  "de": [
+   "Leg den Unterarm an eine Wandkante, den Ellbogen auf Schulterhöhe.",
+   "Mach mit dem gegenüberliegenden Fuß einen Schritt nach vorn.",
+   "Drehe die Brust zur freien Seite, bis du die Dehnung spürst.",
+   "Halte die Schulter tief und atme. Wechsle die Seite."
+  ],
+  "it": [
+   "Appoggia l'avambraccio allo spigolo di un muro, con il gomito all'altezza della spalla.",
+   "Fai un passo avanti con il piede opposto.",
+   "Ruota il petto verso il lato libero finché senti l'allungamento.",
+   "Tieni la spalla bassa e respira. Cambia lato."
+  ],
+  "pt": [
+   "Apoie o antebraço na quina de uma parede, com o cotovelo na altura do ombro.",
+   "Dê um passo à frente com o pé oposto.",
+   "Gire o peito para o lado livre até sentir o alongamento.",
+   "Mantenha o ombro baixo e respire. Troque de lado."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 0.6,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "pec_lower": 0.6,
+   "pec_upper": 0.6,
+   "delt_front": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "chest stretch"
+ },
+ "one_side": true,
+ "hold": true,
+ "similar": [
+  "community-band-pass-through",
+  "community-wall-slide"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 344,
+  "height": 614,
+  "thumb": "images/community-pec-wall-stretch/thumb.webp",
+  "card": "images/community-pec-wall-stretch/card.webp",
+  "still": "images/community-pec-wall-stretch/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-pec-wall-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

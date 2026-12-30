@@ -1,0 +1,243 @@
+{
+ "id": "community-box-jump",
+ "name": {
+  "en": "Box Jump",
+  "es": "Box jump (salto al cajón)",
+  "fr": "Saut sur caisse",
+  "de": "Kastensprung",
+  "it": "Salto sul box",
+  "pt": "Salto na caixa"
+ },
+ "steps": {
+  "en": [
+   "Stand in front of the box with your feet hip-width apart.",
+   "Swing your arms back and bend your hips and knees.",
+   "Jump and land quietly with both whole feet on the box.",
+   "Finish standing with your hips extended.",
+   "Step down, one foot and then the other."
+  ],
+  "es": [
+   "Ponte frente al cajón, con los pies a la anchura de la cadera.",
+   "Lleva los brazos atrás y flexiona cadera y rodillas.",
+   "Salta y apoya los dos pies enteros sobre el cajón, sin ruido.",
+   "Termina de pie, con la cadera estirada.",
+   "Baja andando, primero un pie y luego el otro."
+  ],
+  "fr": [
+   "Place-toi devant la caisse, pieds écartés à la largeur des hanches.",
+   "Amène les bras en arrière et plie les hanches et les genoux.",
+   "Saute et atterris sans bruit, les deux pieds entiers sur la caisse.",
+   "Termine debout, hanches tendues.",
+   "Descends en marchant, un pied puis l'autre."
+  ],
+  "de": [
+   "Steh vor dem Kasten, die Füße hüftbreit.",
+   "Schwing die Arme zurück und beuge Hüfte und Knie.",
+   "Spring und lande leise mit beiden ganzen Füßen auf dem Kasten.",
+   "Steh am Ende mit gestreckter Hüfte.",
+   "Steig herunter, erst ein Fuß, dann der andere."
+  ],
+  "it": [
+   "Mettiti davanti al box, con i piedi alla larghezza delle anche.",
+   "Porta le braccia indietro e piega anche e ginocchia.",
+   "Salta e atterra senza rumore con tutti e due i piedi interi sul box.",
+   "Finisci in piedi, con le anche estese.",
+   "Scendi camminando, prima un piede e poi l'altro."
+  ],
+  "pt": [
+   "Fique em frente à caixa, com os pés na largura do quadril.",
+   "Leve os braços para trás e dobre quadril e joelhos.",
+   "Salte e aterrisse sem barulho, com os dois pés inteiros na caixa.",
+   "Termine em pé, com o quadril estendido.",
+   "Desça andando, primeiro um pé e depois o outro."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "calves": 0.6,
+   "glutes": 0.9,
+   "hamstrings": 0.4,
+   "quads": 0.9
+  },
+  "shares": {
+   "glute_max": 0.9,
+   "rectus_femoris": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "gastrocnemius": 0.6,
+   "biceps_femoris": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "box jump"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-870",
+  "everkinetic-877",
+  "everkinetic-882"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 536,
+  "height": 614,
+  "thumb": "images/community-box-jump/thumb.webp",
+  "card": "images/community-box-jump/card.webp",
+  "start": "images/community-box-jump/start.webp",
+  "end": "images/community-box-jump/end.webp",
+  "between": [
+   "images/community-box-jump/between-1.webp",
+   "images/community-box-jump/between-2.webp",
+   "images/community-box-jump/between-3.webp",
+   "images/community-box-jump/between-4.webp",
+   "images/community-box-jump/between-5.webp"
+  ],
+  "animation": "images/community-box-jump/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-box-jump",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

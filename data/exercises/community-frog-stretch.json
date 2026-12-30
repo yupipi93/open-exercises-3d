@@ -1,0 +1,221 @@
+{
+ "id": "community-frog-stretch",
+ "name": {
+  "en": "Frog Stretch",
+  "es": "Rana (aductores)",
+  "fr": "Étirement de la grenouille",
+  "de": "Froschdehnung",
+  "it": "Allungamento della rana",
+  "pt": "Alongamento do sapo"
+ },
+ "steps": {
+  "en": [
+   "On your hands and knees, spread your knees as wide as you can without pain.",
+   "Keep your feet in line with your knees and your toes pointing out.",
+   "Move your hips back slowly with a flat back.",
+   "Come forward, or hold where you feel the tension, and breathe."
+  ],
+  "es": [
+   "A cuatro apoyos, separa las rodillas todo lo que puedas sin dolor.",
+   "Deja los pies en línea con las rodillas, con las puntas hacia fuera.",
+   "Lleva la cadera atrás despacio, con la espalda plana.",
+   "Vuelve adelante o mantén el punto de tensión y respira."
+  ],
+  "fr": [
+   "À quatre pattes, écarte les genoux autant que possible sans douleur.",
+   "Garde les pieds dans l'axe des genoux, pointes vers l'extérieur.",
+   "Recule lentement les hanches, dos plat.",
+   "Reviens vers l'avant ou tiens là où tu sens la tension, et respire."
+  ],
+  "de": [
+   "Öffne im Vierfüßlerstand die Knie so weit, wie es ohne Schmerz geht.",
+   "Halte die Füße in einer Linie mit den Knien, die Zehen nach außen.",
+   "Schieb die Hüfte langsam mit flachem Rücken zurück.",
+   "Komm nach vorn oder halte dort, wo du Spannung spürst, und atme."
+  ],
+  "it": [
+   "A quattro zampe, allarga le ginocchia più che puoi senza dolore.",
+   "Tieni i piedi in linea con le ginocchia, con le punte in fuori.",
+   "Porta lentamente le anche indietro con la schiena piatta.",
+   "Torna avanti o mantieni dove senti tensione, e respira."
+  ],
+  "pt": [
+   "Em quatro apoios, afaste os joelhos o máximo que puder sem dor.",
+   "Mantenha os pés alinhados com os joelhos, com as pontas para fora.",
+   "Leve o quadril para trás devagar, com as costas retas.",
+   "Volte à frente ou segure onde sentir a tensão, e respire."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [],
+  "groups": {
+   "adductors": 0.7
+  },
+  "shares": {
+   "adductor_longus": 0.7,
+   "adductor_magnus": 0.7
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "adductor stretch"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 296,
+  "thumb": "images/community-frog-stretch/thumb.webp",
+  "card": "images/community-frog-stretch/card.webp",
+  "start": "images/community-frog-stretch/start.webp",
+  "end": "images/community-frog-stretch/end.webp",
+  "between": [
+   "images/community-frog-stretch/between-1.webp",
+   "images/community-frog-stretch/between-2.webp",
+   "images/community-frog-stretch/between-3.webp",
+   "images/community-frog-stretch/between-4.webp",
+   "images/community-frog-stretch/between-5.webp"
+  ],
+  "animation": "images/community-frog-stretch/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-frog-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

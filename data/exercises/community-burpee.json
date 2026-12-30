@@ -1,0 +1,264 @@
+{
+ "id": "community-burpee",
+ "name": {
+  "en": "Burpee",
+  "es": "Burpee",
+  "fr": "Burpee",
+  "de": "Burpee",
+  "it": "Burpee",
+  "pt": "Burpee"
+ },
+ "steps": {
+  "en": [
+   "Crouch and put your hands on the floor.",
+   "Take your feet back into a plank.",
+   "Lower your chest to the floor and push up.",
+   "Jump your feet towards your hands.",
+   "Jump with your arms up. For an easier version, walk your feet and skip the jump."
+  ],
+  "es": [
+   "Agáchate y apoya las manos en el suelo.",
+   "Lleva los pies atrás hasta quedar en plancha.",
+   "Baja el pecho al suelo y empuja para subir.",
+   "Acerca los pies a las manos con un salto.",
+   "Salta con los brazos arriba. Para ir más suave, camina con los pies y no saltes."
+  ],
+  "fr": [
+   "Accroupis-toi et pose les mains au sol.",
+   "Envoie les pieds en arrière jusqu'à la planche.",
+   "Descends la poitrine au sol et repousse.",
+   "Ramène les pieds vers les mains en sautant.",
+   "Saute, bras en l'air. Pour une version plus facile, avance les pieds en marchant et ne saute pas."
+  ],
+  "de": [
+   "Geh in die Hocke und setz die Hände auf den Boden.",
+   "Bring die Füße nach hinten in die Planke.",
+   "Senke die Brust zum Boden und drück dich hoch.",
+   "Spring mit den Füßen zu den Händen.",
+   "Spring mit den Armen nach oben. Leichter: Geh mit den Füßen und lass den Sprung weg."
+  ],
+  "it": [
+   "Accovacciati e metti le mani a terra.",
+   "Porta i piedi indietro fino al plank.",
+   "Abbassa il petto a terra e spingi per risalire.",
+   "Riporta i piedi verso le mani con un salto.",
+   "Salta con le braccia in alto. Per una versione più facile, cammina con i piedi e non saltare."
+  ],
+  "pt": [
+   "Agache-se e apoie as mãos no chão.",
+   "Leve os pés para trás até a prancha.",
+   "Baixe o peito ao chão e empurre para subir.",
+   "Traga os pés para perto das mãos com um salto.",
+   "Salte com os braços para cima. Para facilitar, caminhe com os pés e não salte."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "chest",
+   "quads"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.4,
+   "chest": 0.7,
+   "quads": 0.7,
+   "shoulders": 0.5,
+   "triceps": 0.5
+  },
+  "shares": {
+   "pec_lower": 0.7,
+   "pec_upper": 0.7,
+   "rectus_femoris": 0.7,
+   "vastus_lateralis": 0.7,
+   "vastus_medialis": 0.7,
+   "delt_front": 0.5,
+   "triceps_lateral": 0.5,
+   "triceps_long": 0.5,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "chest"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "burpee"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 380,
+  "height": 614,
+  "thumb": "images/community-burpee/thumb.webp",
+  "card": "images/community-burpee/card.webp",
+  "start": "images/community-burpee/start.webp",
+  "end": "images/community-burpee/end.webp",
+  "between": [
+   "images/community-burpee/between-1.webp",
+   "images/community-burpee/between-2.webp",
+   "images/community-burpee/between-3.webp",
+   "images/community-burpee/between-4.webp",
+   "images/community-burpee/between-5.webp",
+   "images/community-burpee/between-6.webp",
+   "images/community-burpee/between-7.webp",
+   "images/community-burpee/between-8.webp",
+   "images/community-burpee/between-9.webp",
+   "images/community-burpee/between-10.webp",
+   "images/community-burpee/between-11.webp"
+  ],
+  "back": [
+   "images/community-burpee/back-1.webp",
+   "images/community-burpee/back-2.webp",
+   "images/community-burpee/back-3.webp",
+   "images/community-burpee/back-4.webp",
+   "images/community-burpee/back-5.webp",
+   "images/community-burpee/back-6.webp",
+   "images/community-burpee/back-7.webp",
+   "images/community-burpee/back-8.webp",
+   "images/community-burpee/back-9.webp",
+   "images/community-burpee/back-10.webp",
+   "images/community-burpee/back-11.webp"
+  ],
+  "cycle": 3.35,
+  "animation": "images/community-burpee/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-burpee",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

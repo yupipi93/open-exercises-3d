@@ -1,0 +1,218 @@
+{
+ "id": "community-couch-stretch",
+ "name": {
+  "en": "Couch Stretch",
+  "es": "Couch stretch",
+  "fr": "Étirement du canapé",
+  "de": "Couch Stretch",
+  "it": "Couch stretch",
+  "pt": "Couch stretch"
+ },
+ "steps": {
+  "en": [
+   "Put one knee on the floor next to a wall with the top of that foot against it.",
+   "Put the other foot in front with the knee at 90 degrees.",
+   "Squeeze the glute of the back leg and tuck your pelvis.",
+   "Raise your trunk without arching your lower back.",
+   "Breathe and change legs."
+  ],
+  "es": [
+   "Apoya una rodilla en el suelo junto a la pared, con el empeine contra ella.",
+   "Pon el otro pie delante, con la rodilla a 90 grados.",
+   "Aprieta el glúteo de la pierna de atrás y mete la pelvis.",
+   "Sube el tronco sin arquear la zona lumbar.",
+   "Respira y cambia de pierna."
+  ],
+  "fr": [
+   "Pose un genou au sol près d'un mur, le dessus du pied contre le mur.",
+   "Mets l'autre pied devant, genou à 90 degrés.",
+   "Serre le fessier de la jambe arrière et rentre le bassin.",
+   "Redresse le tronc sans creuser le bas du dos.",
+   "Respire et change de jambe."
+  ],
+  "de": [
+   "Setz ein Knie neben einer Wand auf den Boden, den Fußrücken an der Wand.",
+   "Stell den anderen Fuß nach vorn, das Knie auf 90 Grad.",
+   "Spann den Gesäßmuskel des hinteren Beins an und kippe das Becken nach hinten.",
+   "Richte den Rumpf auf, ohne ins Hohlkreuz zu gehen.",
+   "Atme und wechsle das Bein."
+  ],
+  "it": [
+   "Appoggia un ginocchio a terra vicino al muro, con il collo del piede contro il muro.",
+   "Metti l'altro piede davanti, con il ginocchio a 90 gradi.",
+   "Stringi il gluteo della gamba dietro e porta il bacino in retroversione.",
+   "Solleva il tronco senza inarcare la zona lombare.",
+   "Respira e cambia gamba."
+  ],
+  "pt": [
+   "Apoie um joelho no chão perto da parede, com o peito do pé contra ela.",
+   "Coloque o outro pé à frente, com o joelho a 90 graus.",
+   "Contraia o glúteo da perna de trás e encaixe a pelve.",
+   "Erga o tronco sem arquear a lombar.",
+   "Respire e troque de perna."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "groups": {
+   "quads": 0.6
+  },
+  "shares": {
+   "iliopsoas": 0.6,
+   "rectus_femoris": 0.6
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "hip flexor stretch"
+ },
+ "one_side": true,
+ "hold": true,
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 584,
+  "height": 614,
+  "thumb": "images/community-couch-stretch/thumb.webp",
+  "card": "images/community-couch-stretch/card.webp",
+  "still": "images/community-couch-stretch/still.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-couch-stretch",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

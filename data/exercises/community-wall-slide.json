@@ -1,0 +1,239 @@
+{
+ "id": "community-wall-slide",
+ "name": {
+  "en": "Wall Slide",
+  "es": "Wall slides",
+  "fr": "Glissement des bras au mur",
+  "de": "Wandgleiten der Arme",
+  "it": "Scivolamento delle braccia al muro",
+  "pt": "Deslizamento dos braços na parede"
+ },
+ "steps": {
+  "en": [
+   "Lean your back on a wall with your feet one step in front.",
+   "Press your forearms and the backs of your hands to the wall with your elbows bent.",
+   "Slide your arms up without losing contact.",
+   "Stop if your lower back arches.",
+   "Come down slowly, bringing your elbows towards your ribs."
+  ],
+  "es": [
+   "Apoya la espalda en la pared, con los pies un paso por delante.",
+   "Pega a la pared los antebrazos y el dorso de las manos, con los codos flexionados.",
+   "Desliza los brazos hacia arriba sin despegarlos.",
+   "Para si se arquea la espalda baja.",
+   "Baja despacio llevando los codos hacia las costillas."
+  ],
+  "fr": [
+   "Appuie le dos au mur, les pieds un pas devant.",
+   "Colle les avant-bras et le dos des mains au mur, coudes pliés.",
+   "Fais glisser les bras vers le haut sans perdre le contact.",
+   "Arrête-toi si le bas du dos se creuse.",
+   "Redescends lentement en ramenant les coudes vers les côtes."
+  ],
+  "de": [
+   "Lehne den Rücken an eine Wand, die Füße einen Schritt davor.",
+   "Drücke Unterarme und Handrücken mit gebeugten Ellbogen an die Wand.",
+   "Schiebe die Arme nach oben, ohne den Kontakt zu verlieren.",
+   "Stoppe, wenn du ins Hohlkreuz gehst.",
+   "Komm langsam herunter und führe die Ellbogen zu den Rippen."
+  ],
+  "it": [
+   "Appoggia la schiena al muro, con i piedi un passo avanti.",
+   "Premi avambracci e dorso delle mani contro il muro, con i gomiti piegati.",
+   "Fai scivolare le braccia verso l'alto senza perdere il contatto.",
+   "Fermati se la zona lombare si inarca.",
+   "Scendi lentamente portando i gomiti verso le costole."
+  ],
+  "pt": [
+   "Apoie as costas na parede, com os pés um passo à frente.",
+   "Encoste os antebraços e o dorso das mãos na parede, com os cotovelos dobrados.",
+   "Deslize os braços para cima sem perder o contato.",
+   "Pare se a lombar arquear.",
+   "Desça devagar, levando os cotovelos em direção às costelas."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "chest"
+  ],
+  "groups": {
+   "chest": 0.4,
+   "shoulders": 0.5,
+   "traps": 0.6
+  },
+  "shares": {
+   "traps_lower": 0.6,
+   "delt_side": 0.5,
+   "serratus_anterior": 0.4,
+   "infraspinatus": 0.3,
+   "teres_minor": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders",
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "wall slide"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-arm-circles",
+  "community-foam-roller-extension",
+  "community-pec-wall-stretch"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 294,
+  "height": 614,
+  "thumb": "images/community-wall-slide/thumb.webp",
+  "card": "images/community-wall-slide/card.webp",
+  "start": "images/community-wall-slide/start.webp",
+  "end": "images/community-wall-slide/end.webp",
+  "between": [
+   "images/community-wall-slide/between-1.webp",
+   "images/community-wall-slide/between-2.webp",
+   "images/community-wall-slide/between-3.webp",
+   "images/community-wall-slide/between-4.webp",
+   "images/community-wall-slide/between-5.webp"
+  ],
+  "animation": "images/community-wall-slide/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-wall-slide",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

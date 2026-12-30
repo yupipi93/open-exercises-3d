@@ -1,0 +1,241 @@
+{
+ "id": "community-toes-to-bar",
+ "name": {
+  "en": "Toes to Bar",
+  "es": "Toes-to-bar",
+  "fr": "Orteils à la barre",
+  "de": "Zehen zur Stange",
+  "it": "Punte alla sbarra",
+  "pt": "Pés na barra"
+ },
+ "steps": {
+  "en": [
+   "Hang from the bar with active shoulders.",
+   "Tighten your abs and raise your legs together.",
+   "Touch the bar with the tips of your feet.",
+   "Lower with control, without swinging.",
+   "If you cannot reach it, raise your knees to your chest."
+  ],
+  "es": [
+   "Cuélgate de la barra, con los hombros activos.",
+   "Aprieta el abdomen y sube las piernas juntas.",
+   "Toca la barra con la punta de los pies.",
+   "Baja con control, sin balancearte.",
+   "Si no llegas, sube las rodillas al pecho."
+  ],
+  "fr": [
+   "Suspends-toi à la barre, épaules actives.",
+   "Serre les abdos et monte les jambes jointes.",
+   "Touche la barre avec la pointe des pieds.",
+   "Redescends en contrôlant, sans te balancer.",
+   "Si tu n'y arrives pas, monte les genoux vers la poitrine."
+  ],
+  "de": [
+   "Häng dich mit aktiven Schultern an die Stange.",
+   "Spann den Bauch an und hebe die geschlossenen Beine.",
+   "Berühre die Stange mit den Fußspitzen.",
+   "Senke kontrolliert, ohne zu schwingen.",
+   "Wenn du nicht hinkommst, zieh die Knie zur Brust."
+  ],
+  "it": [
+   "Appenditi alla sbarra con le spalle attive.",
+   "Stringi l'addome e solleva le gambe unite.",
+   "Tocca la sbarra con le punte dei piedi.",
+   "Scendi con controllo, senza oscillare.",
+   "Se non ci arrivi, porta le ginocchia al petto."
+  ],
+  "pt": [
+   "Pendure-se na barra com os ombros ativos.",
+   "Contraia o abdômen e suba as pernas juntas.",
+   "Toque a barra com as pontas dos pés.",
+   "Desça com controle, sem balançar.",
+   "Se não alcançar, suba os joelhos até o peito."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "quads",
+   "forearms",
+   "lats"
+  ],
+  "groups": {
+   "abs": 0.9,
+   "forearms": 0.5,
+   "lats": 0.5,
+   "quads": 0.8
+  },
+  "shares": {
+   "rectus_lower": 0.9,
+   "rectus_upper": 0.9,
+   "iliopsoas": 0.8,
+   "finger_flexors": 0.5,
+   "latissimus": 0.5,
+   "wrist_flexors": 0.5
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hanging leg raise"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-978",
+  "wger-979",
+  "community-rope-climb"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 340,
+  "height": 614,
+  "thumb": "images/community-toes-to-bar/thumb.webp",
+  "card": "images/community-toes-to-bar/card.webp",
+  "start": "images/community-toes-to-bar/start.webp",
+  "end": "images/community-toes-to-bar/end.webp",
+  "between": [
+   "images/community-toes-to-bar/between-1.webp",
+   "images/community-toes-to-bar/between-2.webp",
+   "images/community-toes-to-bar/between-3.webp",
+   "images/community-toes-to-bar/between-4.webp",
+   "images/community-toes-to-bar/between-5.webp"
+  ],
+  "animation": "images/community-toes-to-bar/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-toes-to-bar",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

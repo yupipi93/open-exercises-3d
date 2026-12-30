@@ -1,0 +1,247 @@
+{
+ "id": "community-rope-climb",
+ "name": {
+  "en": "Rope Climb",
+  "es": "Rope climb (subir la cuerda)",
+  "fr": "Montée à la corde",
+  "de": "Seilklettern",
+  "it": "Salita alla fune",
+  "pt": "Subida na corda"
+ },
+ "steps": {
+  "en": [
+   "Hold the rope above your head with straight arms.",
+   "Raise your knees and clamp the rope with your feet.",
+   "Stand up on the rope and use your legs to rise.",
+   "Move your hands higher and repeat.",
+   "Come down hand under hand, without sliding."
+  ],
+  "es": [
+   "Agarra la cuerda por encima de la cabeza, con los brazos estirados.",
+   "Sube las rodillas y pinza la cuerda con los pies.",
+   "Ponte de pie sobre la cuerda y sube con las piernas.",
+   "Lleva las manos más arriba y repite.",
+   "Baja con las manos una a una, sin deslizarte."
+  ],
+  "fr": [
+   "Attrape la corde au-dessus de la tête, bras tendus.",
+   "Monte les genoux et bloque la corde avec les pieds.",
+   "Redresse-toi sur la corde et monte avec les jambes.",
+   "Place les mains plus haut et répète.",
+   "Redescends main après main, sans glisser."
+  ],
+  "de": [
+   "Greif das Seil mit gestreckten Armen über dem Kopf.",
+   "Zieh die Knie hoch und klemm das Seil mit den Füßen ein.",
+   "Richte dich auf dem Seil auf und steig mit den Beinen.",
+   "Setz die Hände höher und wiederhole.",
+   "Komm Hand unter Hand herunter, ohne zu rutschen."
+  ],
+  "it": [
+   "Afferra la fune sopra la testa, con le braccia tese.",
+   "Solleva le ginocchia e blocca la fune con i piedi.",
+   "Alzati in piedi sulla fune e sali con le gambe.",
+   "Porta le mani più in alto e ripeti.",
+   "Scendi una mano sotto l'altra, senza scivolare."
+  ],
+  "pt": [
+   "Segure a corda acima da cabeça com os braços estendidos.",
+   "Suba os joelhos e prenda a corda com os pés.",
+   "Fique em pé sobre a corda e suba com as pernas.",
+   "Leve as mãos mais para cima e repita.",
+   "Desça uma mão de cada vez, sem escorregar."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "biceps",
+   "lats"
+  ],
+  "secondary": [
+   "forearms",
+   "abs",
+   "quads"
+  ],
+  "groups": {
+   "abs": 0.5,
+   "biceps": 0.9,
+   "forearms": 0.8,
+   "lats": 0.9,
+   "quads": 0.4
+  },
+  "shares": {
+   "biceps_brachii": 0.9,
+   "latissimus": 0.9,
+   "finger_flexors": 0.8,
+   "wrist_flexors": 0.8,
+   "rectus_lower": 0.5,
+   "rectus_upper": 0.5,
+   "rectus_femoris": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "rope climb"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-rope-pull-to-sit",
+  "community-toes-to-bar",
+  "wger-152"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 160,
+  "height": 614,
+  "thumb": "images/community-rope-climb/thumb.webp",
+  "card": "images/community-rope-climb/card.webp",
+  "start": "images/community-rope-climb/start.webp",
+  "end": "images/community-rope-climb/end.webp",
+  "between": [
+   "images/community-rope-climb/between-1.webp",
+   "images/community-rope-climb/between-2.webp",
+   "images/community-rope-climb/between-3.webp",
+   "images/community-rope-climb/between-4.webp",
+   "images/community-rope-climb/between-5.webp"
+  ],
+  "animation": "images/community-rope-climb/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-rope-climb",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

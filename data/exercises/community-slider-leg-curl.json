@@ -1,0 +1,239 @@
+{
+ "id": "community-slider-leg-curl",
+ "name": {
+  "en": "Slider Leg Curl",
+  "es": "Curl femoral deslizante",
+  "fr": "Leg curl glissé",
+  "de": "Beinbeuger mit Gleitern",
+  "it": "Leg curl con slider",
+  "pt": "Flexão de pernas deslizante"
+ },
+ "steps": {
+  "en": [
+   "Lie down with your heels on two sliders or a towel.",
+   "Raise your hips as in a glute bridge.",
+   "Slide your heels away until your legs are almost straight, without dropping your hips.",
+   "Come back by dragging your heels towards you.",
+   "If you cannot come back, do only the way down."
+  ],
+  "es": [
+   "Túmbate con los talones sobre dos deslizadores o una toalla.",
+   "Sube la cadera como en un puente de glúteo.",
+   "Desliza los talones hasta estirar casi las piernas, sin que caiga la cadera.",
+   "Vuelve arrastrando los talones hacia ti.",
+   "Si no puedes volver, haz solo la bajada."
+  ],
+  "fr": [
+   "Allonge-toi, talons sur deux patins ou une serviette.",
+   "Monte les hanches comme pour un pont fessier.",
+   "Fais glisser les talons jusqu'à tendre presque les jambes, sans baisser les hanches.",
+   "Reviens en ramenant les talons vers toi.",
+   "Si tu n'arrives pas à revenir, fais seulement la descente."
+  ],
+  "de": [
+   "Leg dich hin, die Fersen auf zwei Gleitern oder einem Handtuch.",
+   "Hebe die Hüfte wie bei der Glutebrücke.",
+   "Schieb die Fersen weg, bis die Beine fast gestreckt sind, ohne die Hüfte zu senken.",
+   "Komm zurück, indem du die Fersen zu dir ziehst.",
+   "Wenn du nicht zurückkommst, mach nur den Weg nach unten."
+  ],
+  "it": [
+   "Sdraiati con i talloni su due slider o un asciugamano.",
+   "Solleva le anche come in un ponte per i glutei.",
+   "Fai scivolare i talloni fino a distendere quasi le gambe, senza far cadere le anche.",
+   "Torna trascinando i talloni verso di te.",
+   "Se non riesci a tornare, fai solo la discesa."
+  ],
+  "pt": [
+   "Deite-se com os calcanhares sobre dois deslizadores ou uma toalha.",
+   "Suba o quadril como em uma ponte de glúteos.",
+   "Deslize os calcanhares até quase estender as pernas, sem deixar o quadril cair.",
+   "Volte puxando os calcanhares na sua direção.",
+   "Se não conseguir voltar, faça só a descida."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back"
+  ],
+  "groups": {
+   "glutes": 0.5,
+   "hamstrings": 0.9,
+   "lower_back": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 0.9,
+   "semimembranosus": 0.9,
+   "semitendinosus": 0.9,
+   "glute_max": 0.5,
+   "erector_spinae": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg curl"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-468",
+  "everkinetic-474",
+  "everkinetic-477"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 200,
+  "thumb": "images/community-slider-leg-curl/thumb.webp",
+  "card": "images/community-slider-leg-curl/card.webp",
+  "start": "images/community-slider-leg-curl/start.webp",
+  "end": "images/community-slider-leg-curl/end.webp",
+  "between": [
+   "images/community-slider-leg-curl/between-1.webp",
+   "images/community-slider-leg-curl/between-2.webp",
+   "images/community-slider-leg-curl/between-3.webp",
+   "images/community-slider-leg-curl/between-4.webp",
+   "images/community-slider-leg-curl/between-5.webp"
+  ],
+  "animation": "images/community-slider-leg-curl/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-slider-leg-curl",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

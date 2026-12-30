@@ -1,0 +1,251 @@
+{
+ "id": "community-farmer-carry",
+ "name": {
+  "en": "Farmer's Carry",
+  "es": "Farmer carry (paseo del granjero)",
+  "fr": "Marche du fermier",
+  "de": "Farmer's Walk",
+  "it": "Camminata del contadino",
+  "pt": "Caminhada do fazendeiro"
+ },
+ "steps": {
+  "en": [
+   "Pick up a weight in each hand with your legs bent and your back flat.",
+   "Stand up with your shoulders back and your abs tight.",
+   "Walk with short steps and do not let the weights swing.",
+   "Breathe and look ahead.",
+   "Put the weights down by bending your legs."
+  ],
+  "es": [
+   "Coge un peso en cada mano, con las piernas flexionadas y la espalda plana.",
+   "Ponte de pie, con los hombros atrás y el abdomen firme.",
+   "Camina con pasos cortos y sin balancear los pesos.",
+   "Respira y mira al frente.",
+   "Deja los pesos en el suelo flexionando las piernas."
+  ],
+  "fr": [
+   "Prends un poids dans chaque main, jambes pliées et dos plat.",
+   "Redresse-toi, épaules en arrière et abdos serrés.",
+   "Marche à petits pas sans laisser les poids se balancer.",
+   "Respire et regarde devant toi.",
+   "Pose les poids en pliant les jambes."
+  ],
+  "de": [
+   "Nimm mit gebeugten Beinen und flachem Rücken in jede Hand ein Gewicht.",
+   "Steh auf, die Schultern zurück und der Bauch fest.",
+   "Geh mit kurzen Schritten und lass die Gewichte nicht schwingen.",
+   "Atme und schau nach vorn.",
+   "Stell die Gewichte mit gebeugten Beinen ab."
+  ],
+  "it": [
+   "Prendi un peso in ogni mano, con le gambe piegate e la schiena piatta.",
+   "Alzati, con le spalle indietro e l'addome attivo.",
+   "Cammina a passi corti senza far oscillare i pesi.",
+   "Respira e guarda avanti.",
+   "Posa i pesi piegando le gambe."
+  ],
+  "pt": [
+   "Pegue um peso em cada mão, com as pernas dobradas e as costas retas.",
+   "Fique em pé, com os ombros para trás e o abdômen firme.",
+   "Caminhe com passos curtos sem deixar os pesos balançarem.",
+   "Respire e olhe para a frente.",
+   "Coloque os pesos no chão dobrando as pernas."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "forearms",
+   "traps"
+  ],
+  "secondary": [
+   "obliques",
+   "glutes",
+   "calves"
+  ],
+  "groups": {
+   "calves": 0.3,
+   "forearms": 0.9,
+   "glutes": 0.4,
+   "obliques": 0.5,
+   "traps": 0.9
+  },
+  "shares": {
+   "finger_flexors": 0.9,
+   "traps_upper": 0.9,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "glute_med": 0.4,
+   "gastrocnemius": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "core",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "carry"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "community-suitcase-carry",
+  "gw-bear-hug-carry"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 252,
+  "height": 614,
+  "thumb": "images/community-farmer-carry/thumb.webp",
+  "card": "images/community-farmer-carry/card.webp",
+  "start": "images/community-farmer-carry/start.webp",
+  "end": "images/community-farmer-carry/end.webp",
+  "between": [
+   "images/community-farmer-carry/between-1.webp",
+   "images/community-farmer-carry/between-2.webp",
+   "images/community-farmer-carry/between-3.webp",
+   "images/community-farmer-carry/between-4.webp",
+   "images/community-farmer-carry/between-5.webp"
+  ],
+  "back": [
+   "images/community-farmer-carry/back-1.webp",
+   "images/community-farmer-carry/back-2.webp",
+   "images/community-farmer-carry/back-3.webp",
+   "images/community-farmer-carry/back-4.webp",
+   "images/community-farmer-carry/back-5.webp"
+  ],
+  "cycle": 1.25,
+  "animation": "images/community-farmer-carry/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-farmer-carry",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

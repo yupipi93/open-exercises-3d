@@ -1,0 +1,242 @@
+{
+ "id": "community-suitcase-carry",
+ "name": {
+  "en": "Suitcase Carry",
+  "es": "Suitcase carry (maleta)",
+  "fr": "Marche de la valise",
+  "de": "Koffertragen",
+  "it": "Camminata con valigia",
+  "pt": "Caminhada da mala"
+ },
+ "steps": {
+  "en": [
+   "Hold a weight in one hand only, like a suitcase.",
+   "Stand tall: the weight must not tilt you to any side.",
+   "Walk with short steps and tight abs.",
+   "Cover the distance and change hands."
+  ],
+  "es": [
+   "Coge un peso en una sola mano, como si fuera una maleta.",
+   "Ponte recto: el peso no debe inclinarte hacia ningún lado.",
+   "Camina con pasos cortos y el abdomen firme.",
+   "Haz la distancia y cambia de mano."
+  ],
+  "fr": [
+   "Tiens un poids dans une seule main, comme une valise.",
+   "Redresse-toi : le poids ne doit te pencher d'aucun côté.",
+   "Marche à petits pas, abdos serrés.",
+   "Fais la distance et change de main."
+  ],
+  "de": [
+   "Halte ein Gewicht nur in einer Hand, wie einen Koffer.",
+   "Steh aufrecht: Das Gewicht darf dich zu keiner Seite neigen.",
+   "Geh mit kurzen Schritten und festem Bauch.",
+   "Geh die Strecke und wechsle die Hand."
+  ],
+  "it": [
+   "Tieni un peso in una sola mano, come una valigia.",
+   "Stai eretto: il peso non deve inclinarti da nessun lato.",
+   "Cammina a passi corti con l'addome attivo.",
+   "Completa la distanza e cambia mano."
+  ],
+  "pt": [
+   "Segure um peso em uma só mão, como uma mala.",
+   "Fique ereto: o peso não deve inclinar você para nenhum lado.",
+   "Caminhe com passos curtos e o abdômen firme.",
+   "Complete a distância e troque de mão."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "forearms",
+   "obliques"
+  ],
+  "secondary": [
+   "traps",
+   "glutes"
+  ],
+  "groups": {
+   "forearms": 0.9,
+   "glutes": 0.4,
+   "obliques": 0.9,
+   "traps": 0.5
+  },
+  "shares": {
+   "external_oblique": 0.9,
+   "finger_flexors": 0.9,
+   "internal_oblique": 0.9,
+   "traps_upper": 0.5,
+   "glute_med": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "core",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "carry"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "community-farmer-carry",
+  "gw-bear-hug-carry"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 288,
+  "height": 614,
+  "thumb": "images/community-suitcase-carry/thumb.webp",
+  "card": "images/community-suitcase-carry/card.webp",
+  "start": "images/community-suitcase-carry/start.webp",
+  "end": "images/community-suitcase-carry/end.webp",
+  "between": [
+   "images/community-suitcase-carry/between-1.webp",
+   "images/community-suitcase-carry/between-2.webp",
+   "images/community-suitcase-carry/between-3.webp",
+   "images/community-suitcase-carry/between-4.webp",
+   "images/community-suitcase-carry/between-5.webp"
+  ],
+  "back": [
+   "images/community-suitcase-carry/back-1.webp",
+   "images/community-suitcase-carry/back-2.webp",
+   "images/community-suitcase-carry/back-3.webp",
+   "images/community-suitcase-carry/back-4.webp",
+   "images/community-suitcase-carry/back-5.webp"
+  ],
+  "cycle": 1.25,
+  "animation": "images/community-suitcase-carry/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-suitcase-carry",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

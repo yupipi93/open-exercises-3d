@@ -1,0 +1,248 @@
+{
+ "id": "community-sled-push",
+ "name": {
+  "en": "Sled Push",
+  "es": "Trineo (empuje)",
+  "fr": "Poussée de traîneau",
+  "de": "Schlittenschieben",
+  "it": "Spinta della slitta",
+  "pt": "Empurrar o trenó"
+ },
+ "steps": {
+  "en": [
+   "Hold the poles of the sled with firm arms.",
+   "Lean your body forward with a flat back.",
+   "Push the floor with short, quick steps.",
+   "Keep your hips low and your abs tight."
+  ],
+  "es": [
+   "Agarra las barras del trineo, con los brazos firmes.",
+   "Inclina el cuerpo hacia delante, con la espalda plana.",
+   "Empuja el suelo con pasos cortos y seguidos.",
+   "Mantén la cadera baja y el abdomen firme."
+  ],
+  "fr": [
+   "Tiens les poteaux du traîneau, bras fermes.",
+   "Incline le corps vers l'avant, dos plat.",
+   "Pousse le sol à petits pas rapides.",
+   "Garde les hanches basses et les abdos serrés."
+  ],
+  "de": [
+   "Greif die Stangen des Schlittens mit festen Armen.",
+   "Lehne den Körper mit flachem Rücken nach vorn.",
+   "Drück dich mit kurzen, schnellen Schritten vom Boden ab.",
+   "Halte die Hüfte tief und den Bauch fest."
+  ],
+  "it": [
+   "Afferra i pali della slitta con le braccia ferme.",
+   "Inclina il corpo in avanti con la schiena piatta.",
+   "Spingi il pavimento con passi corti e rapidi.",
+   "Tieni basse le anche e l'addome attivo."
+  ],
+  "pt": [
+   "Segure as barras do trenó com os braços firmes.",
+   "Incline o corpo para a frente com as costas retas.",
+   "Empurre o chão com passos curtos e rápidos.",
+   "Mantenha o quadril baixo e o abdômen firme."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "hamstrings",
+   "shoulders"
+  ],
+  "groups": {
+   "calves": 0.6,
+   "glutes": 0.9,
+   "hamstrings": 0.5,
+   "quads": 0.9,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "glute_max": 0.9,
+   "rectus_femoris": 0.9,
+   "vastus_lateralis": 0.9,
+   "vastus_medialis": 0.9,
+   "gastrocnemius": 0.6,
+   "biceps_femoris": 0.5,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "delt_front": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "sled",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "sled push"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "gw-brisk-walk",
+  "gw-jog",
+  "gw-jog-in-place"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 480,
+  "thumb": "images/community-sled-push/thumb.webp",
+  "card": "images/community-sled-push/card.webp",
+  "start": "images/community-sled-push/start.webp",
+  "end": "images/community-sled-push/end.webp",
+  "between": [
+   "images/community-sled-push/between-1.webp",
+   "images/community-sled-push/between-2.webp",
+   "images/community-sled-push/between-3.webp",
+   "images/community-sled-push/between-4.webp",
+   "images/community-sled-push/between-5.webp"
+  ],
+  "back": [
+   "images/community-sled-push/back-1.webp",
+   "images/community-sled-push/back-2.webp",
+   "images/community-sled-push/back-3.webp",
+   "images/community-sled-push/back-4.webp",
+   "images/community-sled-push/back-5.webp"
+  ],
+  "cycle": 1.15,
+  "animation": "images/community-sled-push/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-sled-push",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

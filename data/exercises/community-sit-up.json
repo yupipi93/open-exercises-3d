@@ -1,0 +1,233 @@
+{
+ "id": "community-sit-up",
+ "name": {
+  "en": "Sit-Up",
+  "es": "Sit-up (abdominal completo)",
+  "fr": "Redressement assis",
+  "de": "Sit-up",
+  "it": "Sit-up",
+  "pt": "Abdominal completo"
+ },
+ "steps": {
+  "en": [
+   "Lie down with your knees bent and your arms over your head.",
+   "Bring your arms forward and raise your trunk.",
+   "Finish sitting with your chest up.",
+   "Lower slowly, without dropping."
+  ],
+  "es": [
+   "Túmbate con las rodillas flexionadas y los brazos por encima de la cabeza. Pon el AbMat bajo la zona lumbar si lo usas.",
+   "Lleva los brazos hacia delante y sube el tronco.",
+   "Termina sentado, con el pecho alto.",
+   "Baja despacio, sin dejarte caer."
+  ],
+  "fr": [
+   "Allonge-toi, genoux pliés et bras au-dessus de la tête.",
+   "Amène les bras vers l'avant et relève le tronc.",
+   "Termine assis, poitrine haute.",
+   "Redescends lentement, sans te laisser tomber."
+  ],
+  "de": [
+   "Leg dich mit gebeugten Knien und den Armen über dem Kopf hin.",
+   "Bring die Arme nach vorn und hebe den Rumpf.",
+   "Sitz am Ende mit hoher Brust.",
+   "Senke dich langsam, ohne dich fallen zu lassen."
+  ],
+  "it": [
+   "Sdraiati con le ginocchia piegate e le braccia sopra la testa.",
+   "Porta le braccia in avanti e solleva il tronco.",
+   "Finisci seduto, con il petto alto.",
+   "Scendi lentamente, senza lasciarti cadere."
+  ],
+  "pt": [
+   "Deite-se com os joelhos dobrados e os braços acima da cabeça.",
+   "Leve os braços para a frente e suba o tronco.",
+   "Termine sentado, com o peito alto.",
+   "Desça devagar, sem se deixar cair."
+  ]
+ },
+ "description": {},
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "quads",
+   "obliques"
+  ],
+  "groups": {
+   "abs": 0.9,
+   "obliques": 0.4,
+   "quads": 0.6
+  },
+  "shares": {
+   "rectus_lower": 0.9,
+   "rectus_upper": 0.9,
+   "iliopsoas": 0.6,
+   "external_oblique": 0.4,
+   "internal_oblique": 0.4
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "sit-up"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-1036",
+  "everkinetic-1039",
+  "gw-dead-bug-heel-slide"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 338,
+  "thumb": "images/community-sit-up/thumb.webp",
+  "card": "images/community-sit-up/card.webp",
+  "start": "images/community-sit-up/start.webp",
+  "end": "images/community-sit-up/end.webp",
+  "between": [
+   "images/community-sit-up/between-1.webp",
+   "images/community-sit-up/between-2.webp",
+   "images/community-sit-up/between-3.webp",
+   "images/community-sit-up/between-4.webp",
+   "images/community-sit-up/between-5.webp"
+  ],
+  "animation": "images/community-sit-up/animation.webp",
+  "credit": {
+   "author": "dmontil, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "community",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "community",
+  "id": "community-sit-up",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#community-exercises",
+  "author": "dmontil",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}
